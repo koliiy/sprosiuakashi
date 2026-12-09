@@ -1,29 +1,7 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="ru" prefix="og: https://ogp.me/ns#">
 
 <head>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112518581', 'ym');
-
-    ym(112518581, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/112518581" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-16QP49BT7J"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-16QP49BT7J');
-  </script>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FCFAFF">
@@ -34,6 +12,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
   <meta property="og:type" content="website">
@@ -46,19 +25,79 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Спроси у Акаши — чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Политика конфиденциальности — Спроси у Акаши">
+  <meta name="twitter:description" content="Политика конфиденциальности сайта Спроси у Акаши. Обработка персональных данных и правила конфиденциальности в соответствии с 152-ФЗ.">
+  <meta name="twitter:image" content="https://www.sprosiuakashi.com/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Спроси у Акаши — чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
-    "name": "Политика конфиденциальности — Спроси у Акаши",
-    "description": "Политика обработки персональных данных проекта Спроси у Акаши",
-    "url": "https://www.sprosiuakashi.com/policy.html",
-    "inLanguage": "ru"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "Политика конфиденциальности — Спроси у Акаши",
+        "description": "Политика обработки персональных данных проекта Спроси у Акаши",
+        "url": "https://www.sprosiuakashi.com/policy.html",
+        "inLanguage": "ru"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Главная",
+            "item": "https://www.sprosiuakashi.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Политика конфиденциальности",
+            "item": "https://www.sprosiuakashi.com/policy.html"
+          }
+        ]
+      }
+    ]
   }
   </script>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=20261122-1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/style.css?v=20261209-2">
+  <!-- Consent opt-out pre-check + Yandex.Metrika counter -->
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('akashi_cookie_accepted') === 'declined') {
+          window['ga-disable-G-16QP49BT7J'] = true;
+          window['disableYaCounter112518581'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112518581', 'ym');
+
+    ym(112518581, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/112518581" width="1" height="1" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-16QP49BT7J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-16QP49BT7J');
+  </script>
 </head>
 
 <body>
@@ -66,6 +105,7 @@
   <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
 
   <!-- ─── FLOATING PILL NAVIGATION ─── -->
+  <header class="site-header">
   <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
     <div class="nav-inner">
       <a href="/" class="nav-logo" aria-label="Спроси у Акаши — На главную">
@@ -77,6 +117,7 @@
         <li><a href="/#pain">Запросы</a></li>
         <li><a href="/#solution">О методе</a></li>
         <li><a href="/hroniki-akashi-raschet-online.html">Код души</a></li>
+        <li><a href="/#case">Кейсы</a></li>
         <li><a href="/otzyvy-khroniki-akashi.html">Отзывы</a></li>
         <li><a href="/stoimost-sessii-hroniki-akashi.html">Стоимость</a></li>
         <li><a href="/#faq">Вопросы</a></li>
@@ -96,6 +137,7 @@
       </div>
     </div>
   </nav>
+  </header>
 
   <!-- Mobile Full-Height Drawer -->
   <div class="nav-mobile-drawer" id="nav-mobile-drawer" aria-hidden="true">
@@ -106,7 +148,7 @@
     <a href="/otzyvy-khroniki-akashi.html">Отзывы клиентов <span>→</span></a>
     <a href="/stoimost-sessii-hroniki-akashi.html">Форматы и донейшн <span>→</span></a>
     <a href="/#faq">Частые вопросы <span>→</span></a>
-    <a href="/#articles">База знаний (21 статья) <span>→</span></a>
+    <a href="/#articles">База знаний и разделы <span>→</span></a>
     <a href="https://t.me/sprosiuakashi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%95%D0%BB%D0%B5%D0%BD%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D1%83." target="_blank" rel="noopener noreferrer" class="mob-cta">Написать Елене в Telegram</a>
   </div>
 
@@ -115,15 +157,19 @@
       <nav class="breadcrumbs" aria-label="Хлебные крошки">
         <a href="/">Главная</a>
         <span class="sep">›</span>
-        <span class="current">Политика конфиденциальности</span>
+        <span class="current" aria-current="page">Политика конфиденциальности</span>
       </nav>
       <div class="eyebrow">Официальный документ · 152-ФЗ</div>
 
       <h1>Политика в отношении <em>обработки персональных данных</em></h1>
 
-      <h2>1. Общие положения</h2>
+      <h2>1. Общие положения и сведения об Операторе</h2>
       <p>Настоящая политика обработки персональных данных составлена в соответствии с требованиями Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» и определяет порядок обработки персональных данных и меры по обеспечению безопасности персональных данных, предпринимаемые на сайте «Спроси у Акаши» (sprosiuakashi.com).</p>
       <p>1.1. Оператор ставит своей важнейшей целью и условием осуществления своей деятельности соблюдение прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.</p>
+      <div class="policy-requisites">
+        <p><strong>Сведения об Операторе персональных данных:</strong></p>
+        <p>Оператор: Елена (проект «Спроси у Акаши», <code>sprosiuakashi.com</code>). Контакт для обращений субъектов персональных данных — исключительно через Telegram-канал: <a href="https://t.me/sprosiuakashi" target="_blank" rel="noopener noreferrer">@sprosiuakashi</a>.</p>
+      </div>
 
       <h2>2. Основные понятия, используемые в Политике</h2>
       <p>2.1. Автоматизированная обработка персональных данных — обработка персональных данных с помощью средств вычислительной техники.</p>
@@ -142,17 +188,50 @@
       <h2>4. Цели обработки персональных данных</h2>
       <p>4.1. Цель обработки персональных данных Пользователя — обратная связь с Пользователем посредством мессенджера Telegram, запись на диагностические и основные онлайн-сессии, а также улучшение качества сайта и его содержания.</p>
 
-      <h2>5. Правовые основания обработки персональных данных</h2>
-      <p>5.1. Оператор обрабатывает персональные данные Пользователя только в случае их добровольной отправки Пользователем при переходе в мессенджер Telegram. Продолжая использовать сайт, Пользователь выражает своё согласие на обработку обезличенных файлов cookie.</p>
+      <h2>5. Правовые основания и согласие на использование cookie</h2>
+      <p>5.1. Оператор обрабатывает персональные данные Пользователя только в случае их добровольной отправки Пользователем при переходе в мессенджер Telegram. Использование аналитических файлов cookie осуществляется на основании выбора Пользователя в уведомлении о cookie (кнопки «Принять» или «Отказаться»).</p>
 
-      <h2>6. Порядок сбора, хранения, передачи и других видов обработки персональных данных</h2>
-      <p>6.1. Безопасность персональных данных, которые обрабатываются Оператором, обеспечивается путём реализации правовых, организационных и технических мер, необходимых для выполнения в полном объёме требований действующего законодательства в области защиты персональных данных.</p>
-      <p>6.2. Оператор обеспечивает сохранность персональных данных и принимает все возможные меры, исключающие доступ к персональным данным неуполномоченных лиц. Все материалы индивидуальных сессий строго конфиденциальны.</p>
-      <p>6.3. Персональные данные Пользователя никогда, ни при каких условиях не будут переданы третьим лицам, за исключением случаев, связанных с исполнением действующего законодательства.</p>
+      <h2>6. Используемые файлы cookie, аналитика и сроки хранения</h2>
+      <p>6.1. На сайте используются технические записи хранилища браузера и аналитические сервисы для оценки посещаемости и улучшения структуры материалов:</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Таблица используемых файлов cookie и хранилища">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>Сервис / Ключ</th>
+              <th>Назначение</th>
+              <th>Срок хранения</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>akashi_cookie_accepted</code> (localStorage)</td>
+              <td>Сохранение вашего выбора в cookie-баннере (принять или отказаться от аналитики)</td>
+              <td>До очистки данных браузера Пользователем</td>
+            </tr>
+            <tr>
+              <td>Яндекс.Метрика (<code>_ym_uid</code>, <code>_ym_d</code>, <code>_ym_isad</code>)</td>
+              <td>Обезличенная статистика посещений, глубина просмотра и клики</td>
+              <td>До 1 года (согласно политике ООО «Яндекс»)</td>
+            </tr>
+            <tr>
+              <td>Google Analytics (<code>_ga</code>, <code>_ga_16QP49BT7J</code>)</td>
+              <td>Обезличенная статистика посещаемости и источников переходов</td>
+              <td>До 2 лет (согласно политике Google LLC)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>6.2. Сроки хранения персональных данных, переданных добровольно при переписке в Telegram, ограничены достижением целей консультирования или моментом отзыва согласия Пользователем.</p>
 
-      <h2>7. Заключительные положения</h2>
-      <p>7.1. Пользователь может получить любые разъяснения по интересующим вопросам, касающимся обработки его персональных данных, обратившись к Оператору через мессенджер Telegram: <a href="https://t.me/sprosiuakashi" target="_blank" rel="noopener noreferrer">@sprosiuakashi</a>.</p>
-      <p>7.2. В данном документе будут отражены любые изменения политики обработки персональных данных Оператором. Политика действует бессрочно до замены её новой версией.</p>
+      <h2>7. Порядок сбора, хранения и трансграничная передача данных</h2>
+      <p>7.1. Безопасность персональных данных, которые обрабатываются Оператором, обеспечивается путём реализации правовых, организационных и технических мер, необходимых для выполнения в полном объёме требований действующего законодательства в области защиты персональных данных.</p>
+      <p>7.2. Оператор обеспечивает сохранность персональных данных и принимает все возможные меры, исключающие доступ к персональным данным неуполномоченных лиц. Все материалы индивидуальных сессий строго конфиденциальны.</p>
+      <p>7.3. Персональные данные Пользователя никогда, ни при каких условиях не будут переданы третьим лицам, за исключением случаев, связанных с исполнением действующего законодательства.</p>
+      <p>7.4. Трансграничная передача данных (ст. 12 152-ФЗ): при согласии Пользователя на использование аналитических cookie обезличенные технические сведения о посещении (cookie, тип устройства, обезличенный IP-адрес) могут передаваться на серверы сервиса Google Analytics (Google LLC, США). Использование Яндекс.Метрики (ООО «Яндекс», РФ) осуществляется на территории Российской Федерации. Пользователь может в любой момент отказаться от передачи таких данных, нажав «Отказаться» в cookie-баннере, отключив cookie в настройках браузера или установив официальный блокировщик Google Analytics.</p>
+
+      <h2>8. Отзыв согласия и заключительные положения</h2>
+      <p>8.1. Пользователь может в любой момент отозвать согласие на обработку персональных данных, запросить уточнение или удаление своих данных, а также получить разъяснения, обратившись к Оператору исключительно через Telegram-канал: <a href="https://t.me/sprosiuakashi" target="_blank" rel="noopener noreferrer">@sprosiuakashi</a> с пометкой «Отзыв согласия на обработку персональных данных».</p>
+      <p>8.2. В данном документе будут отражены любые изменения политики обработки персональных данных Оператором. Политика действует бессрочно до замены её новой версией.</p>
     </article>
   </main>
 
@@ -179,6 +258,7 @@
             <li><a href="/#calculator">Калькулятор кода Души</a></li>
             <li><a href="/#case">Кейсы трансформации</a></li>
             <li><a href="/#reviews">Отзывы со скриншотами</a></li>
+            <li><a href="/#formats">Стоимость и донейшн</a></li>
             <li><a href="/#faq">Ответы на вопросы</a></li>
           </ul>
         </div>
@@ -192,6 +272,8 @@
             <li><a href="/dengi-bloki.html">Деньги и финансовые блоки</a></li>
             <li><a href="/otnosheniya.html">Кармические отношения</a></li>
             <li><a href="/rodovye-programmy.html">Родовые программы и сценарии</a></li>
+            <li><a href="/sistemnye-rasstanovki-online.html">Системные расстановки онлайн</a></li>
+            <li><a href="/rasstanovki-hroniki.html">Расстановки через Хроники Акаши</a></li>
             <li><a href="/voprosy-dlya-khronik.html">50+ вопросов к Хроникам</a></li>
             <li><a href="/proshlye-zhizni.html">Прошлые жизни и карма</a></li>
           </ul>
@@ -203,10 +285,13 @@
             <li><a href="/stoimost-sessii-hroniki-akashi.html">Стоимость и система донейшн</a></li>
             <li><a href="/otzyvy-khroniki-akashi.html">Все отзывы клиентов</a></li>
             <li><a href="/kak-podgotovitsya-k-sessii.html">Как подготовиться к сессии</a></li>
+            <li><a href="/chto-proishodit-posle-sessii.html">Что происходит после сессии</a></li>
+            <li><a href="/kak-vybrat-provodnika.html">Как выбрать проводника</a></li>
             <li><a href="/bezopasnost.html">Безопасность метода</a></li>
             <li><a href="/meditaciya-hroniki-akashi.html">Молитва и медитация входа</a></li>
             <li><a href="/knigi-hroniki-akashi.html">ТОП-7 книг об Акаши</a></li>
             <li><a href="/hroniki-akashi-samostoyatelno.html">Как войти самостоятельно</a></li>
+            <li><a href="/hroniki-akashi-i-pravoslavie.html">Хроники Акаши и православие</a></li>
             <li><a href="/hroniki-akashi-otzyvy-realnye.html">Разбор отзывов: правда или развод</a></li>
             <li><a href="/policy.html">Политика конфиденциальности</a></li>
           </ul>
@@ -224,7 +309,7 @@
   <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Просмотр скриншота отзыва" aria-hidden="true">
     <div class="lightbox-dialog">
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть изображение">×</button>
-      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="lightbox-img" id="lightbox-img" fetchpriority="low">
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="1" height="1" class="lightbox-img" id="lightbox-img" fetchpriority="low">
       <p class="lightbox-caption" id="lightbox-caption"></p>
     </div>
   </div>
@@ -232,13 +317,16 @@
   <!-- Cookie Consent Banner (152-ФЗ / GDPR) -->
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Уведомление об использовании файлов cookie">
     <p>
-      Мы используем файлы cookie и сервис Яндекс.Метрика для анализа работы сайта и улучшения качества материалов в соответствии с <a href="/policy.html">Политикой конфиденциальности</a>.
+      Мы используем файлы cookie, а также сервисы Яндекс.Метрика и Google Analytics для анализа работы сайта и улучшения качества материалов в соответствии с <a href="/policy.html">Политикой конфиденциальности</a>.
     </p>
-    <button type="button" class="cookie-accept-btn" id="cookie-accept-btn">Понятно</button>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-accept-btn" id="cookie-accept-btn">Принять</button>
+      <button type="button" class="cookie-decline-btn" id="cookie-decline-btn">Отказаться</button>
+    </div>
   </div>
 
   <!-- Unified Navigation, Progress Bar, Active Nav, Lightbox, Copy Helper, Cookie Banner & Article TOC -->
-  <script src="app.js?v=20261124"></script>
+  <script src="/app.js?v=20261209-2" defer></script>
 </body>
 
 </html>

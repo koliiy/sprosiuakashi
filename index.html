@@ -1,33 +1,9 @@
 <!DOCTYPE html>
 <html lang="ru" prefix="og: https://ogp.me/ns#">
 <head>
-  <!-- Yandex.Metrika counter -->
-  <script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112518581', 'ym');
-
-    ym(112518581, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-  </script>
-  <noscript><div><img src="https://mc.yandex.ru/watch/112518581" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-  <!-- /Yandex.Metrika counter -->
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-16QP49BT7J"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-16QP49BT7J');
-  </script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#FCFAFF">
-
   <title>Чтение Хроник Акаши онлайн: консультация проводника Елены</title>
   <meta name="description" content="Индивидуальное чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой. Первая диагностика 15–20 мин бесплатно (0 ₽), основная сессия — донейшн.">
   <meta name="keywords" content="хроники акаши, чтение хроник акаши, консультация хроники акаши, предназначение души, кармические задачи, системные расстановки онлайн, проводник хроник акаши">
@@ -39,6 +15,7 @@
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="manifest" href="/site.webmanifest">
 
@@ -53,18 +30,20 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Спроси у Акаши — чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Чтение Хроник Акаши онлайн: консультация проводника Елены">
   <meta name="twitter:description" content="Индивидуальное чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой. Первая диагностика 15–20 мин бесплатно (0 ₽), основная сессия — донейшн.">
   <meta name="twitter:image" content="https://www.sprosiuakashi.com/og-cover.jpg">
+  <meta name="twitter:image:alt" content="Спроси у Акаши — чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой">
 
   <!-- Typography: Manrope -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261122-1">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v=20261209-2">
 
   <!-- Schema.org JSON-LD -->
   <script type="application/ld+json">
@@ -77,7 +56,21 @@
         "url": "https://www.sprosiuakashi.com/",
         "name": "Спроси у Акаши",
         "description": "Индивидуальное чтение Хроник Акаши и системные расстановки онлайн с проводником Еленой",
+        "publisher": {"@id": "https://www.sprosiuakashi.com/#organization"},
         "inLanguage": "ru"
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://www.sprosiuakashi.com/#organization",
+        "name": "Спроси у Акаши",
+        "url": "https://www.sprosiuakashi.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.sprosiuakashi.com/android-chrome-512x512.png",
+          "width": 512,
+          "height": 512
+        },
+        "sameAs": ["https://t.me/sprosiuakashi"]
       },
       {
         "@type": "Person",
@@ -89,15 +82,24 @@
         "sameAs": ["https://t.me/sprosiuakashi"]
       },
       {
-        "@type": "ProfessionalService",
+        "@type": "Service",
         "@id": "https://www.sprosiuakashi.com/#service",
         "name": "Спроси у Акаши — Чтение Хроник Акаши онлайн",
+        "serviceType": "Чтение Хроник Акаши и системные расстановки онлайн",
         "url": "https://www.sprosiuakashi.com/",
         "image": "https://www.sprosiuakashi.com/i.webp",
         "provider": {"@id": "https://www.sprosiuakashi.com/#elena"},
         "description": "Индивидуальные онлайн-сессии чтения Хроник Акаши и системных расстановок: диагностика предназначения, кармических сценариев в отношениях, финансовых блоков и родовых программ.",
         "areaServed": "Worldwide",
-        "availableLanguage": ["Russian"]
+        "availableLanguage": ["Russian"],
+        "offers": {
+          "@type": "Offer",
+          "name": "Первичная диагностика (15–20 минут)",
+          "price": "0",
+          "priceCurrency": "RUB",
+          "availability": "https://schema.org/OnlineOnly",
+          "url": "https://www.sprosiuakashi.com/"
+        }
       },
       {
         "@type": "FAQPage",
@@ -132,7 +134,7 @@
             "name": "Как подготовиться к онлайн-сессии и что для неё нужно?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Специальной эзотерической подготовки не требуется. Достаточно тихого уединённого места, где вас никто не побеспокоит 60–80 минут, стабильного интернета с Telegram, стакана чистой воды и блокнота."
+              "text": "Специальной эзотерической подготовки не требуется. Достаточно тихого уединённого места, где вас никто не побеспокоит 60–90 минут, стабильного интернета с Telegram, стакана чистой воды и блокнота."
             }
           },
           {
@@ -172,11 +174,44 @@
     ]
   }
   </script>
+  <!-- Consent opt-out pre-check + Yandex.Metrika counter -->
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('akashi_cookie_accepted') === 'declined') {
+          window['ga-disable-G-16QP49BT7J'] = true;
+          window['disableYaCounter112518581'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=112518581', 'ym');
+
+    ym(112518581, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/112518581" width="1" height="1" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-16QP49BT7J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-16QP49BT7J');
+  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
 
   <!-- ─── FLOATING PILL NAVIGATION ─── -->
+  <header class="site-header">
   <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
     <div class="nav-inner">
       <a href="#top" class="nav-logo" aria-label="Спроси у Акаши — На главную">
@@ -208,6 +243,7 @@
       </div>
     </div>
   </nav>
+  </header>
 
   <!-- Mobile Full-Height Drawer -->
   <div class="nav-mobile-drawer" id="nav-mobile-drawer" aria-hidden="true">
@@ -219,7 +255,7 @@
     <a href="#about">О проводнике Елене <span>→</span></a>
     <a href="#formats">Форматы и донейшн <span>→</span></a>
     <a href="#faq">Частые вопросы <span>→</span></a>
-    <a href="#articles">База знаний (21 статья) <span>→</span></a>
+    <a href="#articles">База знаний и разделы <span>→</span></a>
     <a href="https://t.me/sprosiuakashi?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%2C%20%D0%95%D0%BB%D0%B5%D0%BD%D0%B0!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%D0%BD%D0%B0%20%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%83%D1%8E%20%D0%B4%D0%B8%D0%B0%D0%B3%D0%BD%D0%BE%D1%81%D1%82%D0%B8%D0%BA%D1%83." target="_blank" rel="noopener noreferrer" class="mob-cta">Написать Елене в Telegram</a>
   </div>
 
@@ -262,7 +298,7 @@
                 <span>Первая встреча 15–20 минут в Telegram — бесплатно и без обязательств</span>
               </div>
               <div class="contact-backup-row">
-                <button type="button" class="btn-copy-tg" data-copy-tg="@sprosiuakashi" aria-label="Скопировать ник @sprosiuakashi для поиска в Telegram">
+                <button type="button" class="btn-copy-tg" data-copy-tg="@sprosiuakashi">
                   <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                   <span>Скопировать ник @sprosiuakashi (если не открывается ссылка)</span>
                 </button>
@@ -308,56 +344,56 @@
           <article class="pain-card reveal">
             <div class="pain-card-top">
               <div class="pain-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
               </div>
               <span class="pain-num">01 / ПРЕДНАЗНАЧЕНИЕ</span>
             </div>
             <div>
               <h3>Потеря ориентира и своего масштаба</h3>
               <p>Внешне всё благополучно, но внутри растёт ощущение: «Я живу не свою жизнь, занимаюсь не своим делом и реализую лишь малую часть своего потенциала».</p>
-              <div class="mt-24"><a href="prednaznachenie.html" class="format-price-link">Как найти предназначение Души →</a></div>
+              <div class="mt-24"><a href="/prednaznachenie.html" class="format-price-link">Как найти предназначение Души →</a></div>
             </div>
           </article>
 
           <article class="pain-card reveal rd1">
             <div class="pain-card-top">
               <div class="pain-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
               </div>
               <span class="pain-num">02 / ФИНАНСЫ</span>
             </div>
             <div>
               <h3>Невидимый финансовый потолок</h3>
               <p>Вы работаете за троих, запускаете проекты, но доход упирается в одну и ту же планку, а любые свободные деньги мгновенно уходят на непредвиденные траты.</p>
-              <div class="mt-24"><a href="dengi-bloki.html" class="format-price-link">Разбор денежных блоков в Акаши →</a></div>
+              <div class="mt-24"><a href="/dengi-bloki.html" class="format-price-link">Разбор денежных блоков в Акаши →</a></div>
             </div>
           </article>
 
           <article class="pain-card reveal">
             <div class="pain-card-top">
               <div class="pain-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
               </div>
               <span class="pain-num">03 / ОТНОШЕНИЯ</span>
             </div>
             <div>
               <h3>Болезненные кармические сценарии в паре</h3>
               <p>Притягиваются партнёры с одинаковым типажом, возникает тяжёлая эмоциональная зависимость, обиды или страх близости, которые не удаётся разорвать годами.</p>
-              <div class="mt-24"><a href="otnosheniya.html" class="format-price-link">Кармические отношения и контракты →</a></div>
+              <div class="mt-24"><a href="/otnosheniya.html" class="format-price-link">Кармические отношения и контракты →</a></div>
             </div>
           </article>
 
           <article class="pain-card reveal rd1">
             <div class="pain-card-top">
               <div class="pain-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
               </div>
               <span class="pain-num">04 / ЭНЕРГИЯ И РОД</span>
             </div>
             <div>
               <h3>Хронический упадок сил и чужой груз</h3>
               <p>Ощущение, что вы несёте на плечах тяжесть всей семьи, парализующий страх перед важным выбором (переезд, смена работы, развод) и синдром отложенной жизни.</p>
-              <div class="mt-24"><a href="rodovye-programmy.html" class="format-price-link">Проработка родовых программ →</a></div>
+              <div class="mt-24"><a href="/rodovye-programmy.html" class="format-price-link">Проработка родовых программ →</a></div>
             </div>
           </article>
         </div>
@@ -392,22 +428,22 @@
         <div class="method-visual reveal">
           <div class="method-card">
             <div class="mc-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             </div>
             <h3>Хроники Акаши — память и план Души</h3>
             <p>Квантовая библиотека, где зафиксирован весь опыт вашей Души: её врождённые дары, задачи на текущее воплощение, контракты с близкими людьми и старые обеты (бедности, молчания, самопожертвования), которые пора завершить.</p>
-            <div class="mt-24"><a href="chto-takoe-hroniki-akashi.html" class="format-price-link">Что такое Хроники Акаши простыми словами →</a></div>
+            <div class="mt-24"><a href="/chto-takoe-hroniki-akashi.html" class="format-price-link">Что такое Хроники Акаши простыми словами →</a></div>
           </div>
 
           <div class="method-plus" aria-hidden="true">+</div>
 
           <div class="method-card">
             <div class="mc-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
             </div>
             <h3>Системные расстановки — порядок в Роду</h3>
             <p>Бережная работа с семейно-родовой системой. Помогает снять бессознательную лояльность тяжёлым судьбам предков («не жили богато — нечего и начинать»), вернуть чужую вину и занять своё сильное место в жизни.</p>
-            <div class="mt-24"><a href="sistemnye-rasstanovki-online.html" class="format-price-link">Как проходят системные расстановки онлайн →</a></div>
+            <div class="mt-24"><a href="/sistemnye-rasstanovki-online.html" class="format-price-link">Как проходят системные расстановки онлайн →</a></div>
           </div>
         </div>
 
@@ -462,7 +498,7 @@
               <h2 class="stitle">Узнайте свой стартовый <em>Аркан и кармический код Души</em> по дате рождения</h2>
             </div>
             <p>
-              Дата рождения задаёт входные координаты вашего воплощения. Введите день, месяц и год рождения, чтобы мгновенно узнать базовую вибрацию Души, или откройте <a href="hroniki-akashi-raschet-online.html" class="faq-link">полный справочник 22 кодов с расчётом совместимости</a>.
+              Дата рождения задаёт входные координаты вашего воплощения. Введите день, месяц и год рождения, чтобы мгновенно узнать базовую вибрацию Души, или откройте <a href="/hroniki-akashi-raschet-online.html" class="faq-link">полный справочник 22 кодов с расчётом совместимости</a>.
             </p>
           </div>
 
@@ -527,19 +563,19 @@
         </div>
 
         <div class="case-tabs reveal" role="tablist" aria-label="Примеры кейсов по сферам запроса">
-          <button type="button" class="case-tab-btn active" role="tab" aria-selected="true" aria-controls="case-panel-money" id="case-tab-money" data-case-target="case-panel-money">
+          <button type="button" class="case-tab-btn active" role="tab" aria-selected="true" tabindex="0" aria-controls="case-panel-money" id="case-tab-money" data-case-target="case-panel-money">
             <span class="case-tab-num">01</span>
             <span>Финансы и потолок</span>
           </button>
-          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" aria-controls="case-panel-love" id="case-tab-love" data-case-target="case-panel-love">
+          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="case-panel-love" id="case-tab-love" data-case-target="case-panel-love">
             <span class="case-tab-num">02</span>
             <span>Отношения и пара</span>
           </button>
-          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" aria-controls="case-panel-purpose" id="case-tab-purpose" data-case-target="case-panel-purpose">
+          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="case-panel-purpose" id="case-tab-purpose" data-case-target="case-panel-purpose">
             <span class="case-tab-num">03</span>
             <span>Предназначение Души</span>
           </button>
-          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" aria-controls="case-panel-ancestry" id="case-tab-ancestry" data-case-target="case-panel-ancestry">
+          <button type="button" class="case-tab-btn" role="tab" aria-selected="false" tabindex="-1" aria-controls="case-panel-ancestry" id="case-tab-ancestry" data-case-target="case-panel-ancestry">
             <span class="case-tab-num">04</span>
             <span>Род и энергия</span>
           </button>
@@ -678,7 +714,7 @@
             <h2 class="stitle">Что пишут клиенты в Telegram после сессий чтения Хроник</h2>
           </div>
           <p class="section-head-desc">
-            Ниже — подлинные скриншоты сообщений от людей, прошедших диагностику и глубокие сессии. Ещё больше историй собрано на <a href="otzyvy-khroniki-akashi.html" class="text-gold-link">отдельной странице отзывов</a>.
+            Ниже — подлинные скриншоты сообщений от людей, прошедших диагностику и глубокие сессии. Ещё больше историй собрано на <a href="/otzyvy-khroniki-akashi.html" class="text-gold-link">отдельной странице отзывов</a>.
           </p>
         </div>
 
@@ -753,7 +789,7 @@
           <button type="button" class="btn-ghost" id="toggle-more-reviews" aria-expanded="false">
             <span>Показать ещё 3 скриншота отзывов ↓</span>
           </button>
-          <a href="otzyvy-khroniki-akashi.html" class="btn-ghost">
+          <a href="/otzyvy-khroniki-akashi.html" class="btn-ghost">
             <span>Все отзывы и истории клиентов →</span>
           </a>
         </div>
@@ -840,25 +876,25 @@
               <div class="quiz-options">
                 <button type="button" class="quiz-opt" data-home-step="1" data-home-val="money">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
                   </span>
                   <span><strong>Деньги и реализация</strong>Невидимый финансовый потолок, долги, страх поднять чек или выгорание</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="1" data-home-val="love">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
                   </span>
                   <span><strong>Отношения и семья</strong>Повторяющиеся типажи партнёров, одиночество, кризис или кармическая связь</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="1" data-home-val="purpose">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
                   </span>
                   <span><strong>Предназначение и путь Души</strong>Ощущение «живу не свою жизнь», поиск своих истинных даров и масштаба</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="1" data-home-val="ancestry">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                   </span>
                   <span><strong>Родовые сценарии и энергия</strong>Тяжёлые семейные программы, хронический упадок сил и фоновая тревога</span>
                 </button>
@@ -872,25 +908,25 @@
               <div class="quiz-options">
                 <button type="button" class="quiz-opt" data-home-step="2" data-home-val="День сурка: декорации и люди меняются, а итог всегда один и тот же">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
                   </span>
                   <span><strong>Эффект «Дня сурка»</strong>Люди, работы и обстоятельства меняются, но сценарий завершается одинаково</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Невидимая стена: делаю максимум усилий, но упираюсь в потолок">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                   </span>
                   <span><strong>Невидимая стеклянная стена</strong>Делаю всё правильно и много работаю, но результат упирается в потолок</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Чужой груз: ощущение, что проживаю не свою судьбу или несу ответственность за всех">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
                   </span>
                   <span><strong>Чужой груз на плечах</strong>Будто проживаю судьбу родителей или тащу ответственность за всю семью</span>
                 </button>
                 <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Страх шага: умом понимаю, что пора менять жизнь, но внутри сковывает тревога">
                   <span class="quiz-opt-icon" aria-hidden="true">
-                    <svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
                   </span>
                   <span><strong>Внутренний стоп-кран</strong>Умом понимаю, что пора делать шаг, но тело сковывает необъяснимый страх</span>
                 </button>
@@ -920,7 +956,7 @@
             </div>
 
             <!-- Quiz Result -->
-            <div class="quiz-step" id="home-q-result">
+            <div class="quiz-step" id="home-q-result" aria-live="polite">
               <div class="quiz-result">
                 <div class="quiz-res-badge" id="home-res-badge">✦ Диагностический профиль готов</div>
                 <h3 id="home-res-title" class="quiz-res-head">Вероятный источник: кармический и родовой уровень</h3>
@@ -956,7 +992,7 @@
             <h2 class="stitle">Прозрачные условия: начните с бесплатной диагностики вашего запроса</h2>
           </div>
           <p class="section-head-desc">
-            Все встречи проходят онлайн в Telegram (аудио- или видеосвязь) и доступны из любой точки мира. Подробнее о философии оплаты читайте на <a href="stoimost-sessii-hroniki-akashi.html" class="text-gold-link">странице стоимости сессий</a>.
+            Все встречи проходят онлайн в Telegram (аудио- или видеосвязь) и доступны из любой точки мира. Подробнее о философии оплаты читайте на <a href="/stoimost-sessii-hroniki-akashi.html" class="text-gold-link">странице стоимости сессий</a>.
           </p>
         </div>
 
@@ -1026,7 +1062,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Это абсолютно безопасно и экологично. Хроники Акаши — это пространство безусловной любви и поддержки вашей собственной Души. В Поле нет пугающих прогнозов или «приговоров»: Хранители передают ровно тот объём информации, к которому вы готовы прямо сейчас во благо вашему росту. Подробнее читайте в статье <a href="bezopasnost.html" class="faq-link">«Безопасно ли обращаться к Хроникам Акаши»</a>.
+                  Это абсолютно безопасно и экологично. Хроники Акаши — это пространство безусловной любви и поддержки вашей собственной Души. В Поле нет пугающих прогнозов или «приговоров»: Хранители передают ровно тот объём информации, к которому вы готовы прямо сейчас во благо вашему росту. Подробнее читайте в статье <a href="/bezopasnost.html" class="faq-link">«Безопасно ли обращаться к Хроникам Акаши»</a>.
                 </div>
               </div>
             </div>
@@ -1050,7 +1086,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Вам не нужно готовить идеальные формулировки заранее. Именно для этого существует бесплатная 15–20-минутная диагностическая встреча: вы просто рассказываете своими словами, что вас беспокоит, а я помогаю выделить корень и составить точные, глубокие вопросы к Полю. Также вы можете заглянуть в подборку <a href="voprosy-dlya-khronik.html" class="faq-link">«50+ лучших вопросов к Хроникам Акаши»</a>.
+                  Вам не нужно готовить идеальные формулировки заранее. Именно для этого существует бесплатная 15–20-минутная диагностическая встреча: вы просто рассказываете своими словами, что вас беспокоит, а я помогаю выделить корень и составить точные, глубокие вопросы к Полю. Также вы можете заглянуть в подборку <a href="/voprosy-dlya-khronik.html" class="faq-link">«50+ лучших вопросов к Хроникам Акаши»</a>.
                 </div>
               </div>
             </div>
@@ -1062,7 +1098,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Специальной эзотерической подготовки не требуется. Достаточно тихого уединённого места, где вас никто не побеспокоит 60–80 минут, стабильного интернета с Telegram, стакана чистой воды и блокнота. Полную памятку смотрите на странице <a href="kak-podgotovitsya-k-sessii.html" class="faq-link">«Как подготовиться к сессии»</a>.
+                  Специальной эзотерической подготовки не требуется. Достаточно тихого уединённого места, где вас никто не побеспокоит 60–90 минут, стабильного интернета с Telegram, стакана чистой воды и блокнота. Полную памятку смотрите на странице <a href="/kak-podgotovitsya-k-sessii.html" class="faq-link">«Как подготовиться к сессии»</a>.
                 </div>
               </div>
             </div>
@@ -1074,7 +1110,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Формат осознанного донейшн (оплаты по сердцу) позволяет сохранить чистоту проводника и сделать глубокую духовную помощь доступной людям с разным уровнем дохода. Вы сами определяете сумму благодарности после сессии, опираясь на ценность полученных ответов. Подробнее — на странице <a href="stoimost-sessii-hroniki-akashi.html" class="faq-link">«Стоимость сессий и философия донейшн»</a>.
+                  Формат осознанного донейшн (оплаты по сердцу) позволяет сохранить чистоту проводника и сделать глубокую духовную помощь доступной людям с разным уровнем дохода. Вы сами определяете сумму благодарности после сессии, опираясь на ценность полученных ответов. Подробнее — на странице <a href="/stoimost-sessii-hroniki-akashi.html" class="faq-link">«Стоимость сессий и философия донейшн»</a>.
                 </div>
               </div>
             </div>
@@ -1098,7 +1134,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Мы не растягиваем работу на месяцы: один глубокий запрос (финансовый потолок, сценарий в отношениях или поиск предназначения) полноценно разбирается за одну сессию длительностью 60–90 минут. По вашему желанию сохраняется аудиозапись встречи, чтобы вы могли спокойно переслушивать инсайты и рекомендации по мере их интеграции. Подробнее — в памятке <a href="chto-proishodit-posle-sessii.html" class="faq-link">«Что происходит после сессии»</a>.
+                  Мы не растягиваем работу на месяцы: один глубокий запрос (финансовый потолок, сценарий в отношениях или поиск предназначения) полноценно разбирается за одну сессию длительностью 60–90 минут. По вашему желанию сохраняется аудиозапись встречи, чтобы вы могли спокойно переслушивать инсайты и рекомендации по мере их интеграции. Подробнее — в памятке <a href="/chto-proishodit-posle-sessii.html" class="faq-link">«Что происходит после сессии»</a>.
                 </div>
               </div>
             </div>
@@ -1110,7 +1146,7 @@
               </button>
               <div class="faq-body">
                 <div class="faq-body-inner">
-                  Да, полностью. Работа в Хрониках Акаши не имеет отношения к магии, приворотам, гаданию или оккультным ритуалам. Это молитвенное, уважительное обращение к Высшему Божественному замыслу и памяти вашей Души (в христианской традиции этому соответствует образ «Книги Жизни»). Подробный разбор читайте в статье <a href="hroniki-akashi-i-pravoslavie.html" class="faq-link">«Хроники Акаши и православие»</a>.
+                  Да, полностью. Работа в Хрониках Акаши не имеет отношения к магии, приворотам, гаданию или оккультным ритуалам. Это молитвенное, уважительное обращение к Высшему Божественному замыслу и памяти вашей Души (в христианской традиции этому соответствует образ «Книги Жизни»). Подробный разбор читайте в статье <a href="/hroniki-akashi-i-pravoslavie.html" class="faq-link">«Хроники Акаши и православие»</a>.
                 </div>
               </div>
             </div>
@@ -1132,217 +1168,217 @@
           </p>
         </div>
 
-        <div class="articles-filter-bar reveal" role="tablist" aria-label="Фильтр статей базы знаний по темам">
-          <button type="button" class="art-filter-btn active" role="tab" aria-selected="true" data-art-filter="all">
+        <div class="articles-filter-bar reveal" role="group" aria-label="Фильтр статей базы знаний по темам">
+          <button type="button" class="art-filter-btn active" aria-pressed="true" data-art-filter="all">
             <span>Все материалы</span>
             <span class="art-filter-count">21</span>
           </button>
-          <button type="button" class="art-filter-btn" role="tab" aria-selected="false" data-art-filter="basics">
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="basics">
             <span>Основы и метод</span>
             <span class="art-filter-count">5</span>
           </button>
-          <button type="button" class="art-filter-btn" role="tab" aria-selected="false" data-art-filter="money-purpose">
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="money-purpose">
             <span>Деньги и предназначение</span>
             <span class="art-filter-count">3</span>
           </button>
-          <button type="button" class="art-filter-btn" role="tab" aria-selected="false" data-art-filter="love-ancestry">
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="love-ancestry">
             <span>Отношения, Род и карма</span>
             <span class="art-filter-count">5</span>
           </button>
-          <button type="button" class="art-filter-btn" role="tab" aria-selected="false" data-art-filter="practice">
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="practice">
             <span>Практика и подготовка</span>
             <span class="art-filter-count">5</span>
           </button>
-          <button type="button" class="art-filter-btn" role="tab" aria-selected="false" data-art-filter="reviews-pricing">
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="reviews-pricing">
             <span>Отзывы и стоимость</span>
             <span class="art-filter-count">3</span>
           </button>
         </div>
 
         <div class="articles-grid" id="articles-grid">
-          <a href="hroniki-akashi-samostoyatelno.html" class="art-card reveal" data-cat="practice">
+          <a href="/hroniki-akashi-samostoyatelno.html" class="art-card reveal" data-cat="practice">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
             </div>
             <h3>Как войти и подключиться к Хроникам Акаши самостоятельно: 5 шагов</h3>
             <p>Пошаговая техника входа дома, 6 главных ошибок новичков и как отличить голос Души от игр ума.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="meditaciya-hroniki-akashi.html" class="art-card reveal rd1" data-cat="practice">
+          <a href="/meditaciya-hroniki-akashi.html" class="art-card reveal rd1" data-cat="practice">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
             </div>
             <h3>Молитва Пути Линды Хау (Хоу) для входа в Хроники Акаши и медитация</h3>
             <p>Точный текст открывающей и закрывающей молитвы (для себя и для других), настройка «Луч света» и краткая замена.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="chto-takoe-hroniki-akashi.html" class="art-card reveal rd2" data-cat="basics">
+          <a href="/chto-takoe-hroniki-akashi.html" class="art-card reveal rd2" data-cat="basics">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
             </div>
             <h3>Что такое Хроники Акаши (акашические и акашийские записи) простыми словами</h3>
             <p>Полный гид без мистики: как устроено поле и записи Акаши, что там можно узнать и как с ними работать.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="hroniki-akashi-raschet-online.html" class="art-card reveal" data-cat="money-purpose">
+          <a href="/hroniki-akashi-raschet-online.html" class="art-card reveal" data-cat="money-purpose">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="16" y2="10"/><line x1="8" y1="14" x2="12" y2="14"/></svg>
             </div>
             <h3>Хроники Акаши по дате рождения: рассчитать онлайн бесплатно</h3>
             <p>Бесплатный калькулятор базового кода Души из 22 архетипов и интерактивный тест из 3 шагов для формирования вашего запроса.</p>
             <span class="art-arrow">Открыть расчёт →</span>
           </a>
 
-          <a href="voprosy-dlya-khronik.html" class="art-card reveal rd1" data-cat="practice">
+          <a href="/voprosy-dlya-khronik.html" class="art-card reveal rd1" data-cat="practice">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
             </div>
             <h3>50+ вопросов к Хроникам Акаши: примеры сильных формулировок</h3>
             <p>Готовые списки глубоких вопросов по сферам денег, финансового плана, предназначения, Рода, отношений и прошлых жизней.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="hroniki-akashi-otzyvy-realnye.html" class="art-card reveal rd2" data-cat="reviews-pricing">
+          <a href="/hroniki-akashi-otzyvy-realnye.html" class="art-card reveal rd2" data-cat="reviews-pricing">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
             </div>
             <h3>Хроники Акаши — реальные и отрицательные отзывы: опыт тех, кто пробовал</h3>
             <p>Объективный взгляд на метод, живые скриншоты, почему бывают скептические отзывы на форумах и где граница правды.</p>
             <span class="art-arrow">Читать разбор →</span>
           </a>
 
-          <a href="prednaznachenie.html" class="art-card reveal is-collapsed-more" data-cat="money-purpose">
+          <a href="/prednaznachenie.html" class="art-card reveal is-collapsed-more" data-cat="money-purpose">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
             </div>
             <h3>Как найти своё предназначение и миссию Души через Хроники Акаши</h3>
             <p>Почему возникает ощущение жизни «не на своём месте» и как увидеть свои врождённые дары и вектор реализации.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="dengi-bloki.html" class="art-card reveal rd1 is-collapsed-more" data-cat="money-purpose">
+          <a href="/dengi-bloki.html" class="art-card reveal rd1 is-collapsed-more" data-cat="money-purpose">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
             </div>
             <h3>Блоки на деньги в Хрониках Акаши: откуда берётся стеклянный потолок</h3>
             <p>Кармические обеты бедности, страх больших денег и родовые запреты на достаток — как их распознать и трансформировать.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="otnosheniya.html" class="art-card reveal rd2 is-collapsed-more" data-cat="love-ancestry">
+          <a href="/otnosheniya.html" class="art-card reveal rd2 is-collapsed-more" data-cat="love-ancestry">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
             </div>
             <h3>Кармические отношения и одиночество: взгляд из Хроник Акаши</h3>
             <p>6 признаков кармической связи, почему повторяются сценарии в любви и как экологично завершить старые контракты.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="stoimost-sessii-hroniki-akashi.html" class="art-card reveal is-collapsed-more" data-cat="reviews-pricing">
+          <a href="/stoimost-sessii-hroniki-akashi.html" class="art-card reveal is-collapsed-more" data-cat="reviews-pricing">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
             </div>
             <h3>Сколько стоит сессия (сеанс) Хроник Акаши онлайн: цена и донейшн</h3>
             <p>Подробно о форматах консультации, бесплатной первой диагностике, философии оплаты по сердцу и сервисе Tribute.</p>
             <span class="art-arrow">Узнать условия →</span>
           </a>
 
-          <a href="proshlye-zhizni.html" class="art-card reveal rd1 is-collapsed-more" data-cat="love-ancestry">
+          <a href="/proshlye-zhizni.html" class="art-card reveal rd1 is-collapsed-more" data-cat="love-ancestry">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
             </div>
             <h3>Прошлые жизни в Хрониках Акаши: как опыт Души влияет на настоящее</h3>
             <p>Зачем смотреть прошлые воплощения, чем метод отличается от гипноза и как исцелить кармические отпечатки.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="rodovye-programmy.html" class="art-card reveal rd2 is-collapsed-more" data-cat="love-ancestry">
+          <a href="/rodovye-programmy.html" class="art-card reveal rd2 is-collapsed-more" data-cat="love-ancestry">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
             </div>
             <h3>Родовые программы и сценарии: список установок и как с ними работать</h3>
             <p>Как выглядит родовая система в Поле, как переплетения с предками влияют на деньги и семью и как вернуть чужой груз.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="rasstavnovki-hroniki.html" class="art-card reveal is-collapsed-more" data-cat="love-ancestry">
+          <a href="/rasstanovki-hroniki.html" class="art-card reveal is-collapsed-more" data-cat="love-ancestry">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
             </div>
             <h3>Расстановки через Хроники Акаши: отличие и синтез двух методов</h3>
             <p>Сравнение двух подходов и пошаговый разбор того, почему их объединение в одной сессии даёт самый устойчивый результат.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="sistemnye-rasstanovki-online.html" class="art-card reveal rd1 is-collapsed-more" data-cat="love-ancestry">
+          <a href="/sistemnye-rasstanovki-online.html" class="art-card reveal rd1 is-collapsed-more" data-cat="love-ancestry">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
             </div>
             <h3>Системные расстановки онлайн: как работает поле на расстоянии</h3>
             <p>Как проходит индивидуальная онлайн-расстановка один на один, какие родовые запросы она решает и почему расстояние не помеха.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="bezopasnost.html" class="art-card reveal rd2 is-collapsed-more" data-cat="basics">
+          <a href="/bezopasnost.html" class="art-card reveal rd2 is-collapsed-more" data-cat="basics">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
             </div>
             <h3>Чем опасны Хроники Акаши: 5 реальных рисков, мифы и защита</h3>
             <p>Честный разбор главных страхов, ошибок новичков и правил экологичной работы с информационным полем.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="hroniki-akashi-i-pravoslavie.html" class="art-card reveal is-collapsed-more" data-cat="basics">
+          <a href="/hroniki-akashi-i-pravoslavie.html" class="art-card reveal is-collapsed-more" data-cat="basics">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
             </div>
             <h3>Хроники Акаши и православие: грех ли это, секта или нет</h3>
             <p>Как соотносятся образ Книги Жизни, молитвенный настрой, свобода воли и христианское мировоззрение.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="kak-vybrat-provodnika.html" class="art-card reveal rd1 is-collapsed-more" data-cat="basics">
+          <a href="/kak-vybrat-provodnika.html" class="art-card reveal rd1 is-collapsed-more" data-cat="basics">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
             </div>
             <h3>Как выбрать проводника (чтеца) Хроник Акаши: 7 критериев</h3>
             <p>Признаки профессионализма, этики и чистоты канала: зелёные и красные флаги при выборе специалиста.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="kak-podgotovitsya-k-sessii.html" class="art-card reveal rd2 is-collapsed-more" data-cat="practice">
+          <a href="/kak-podgotovitsya-k-sessii.html" class="art-card reveal rd2 is-collapsed-more" data-cat="practice">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
             </div>
             <h3>Как подготовиться к сессии чтения Хроник Акаши: памятка клиенту</h3>
             <p>Пошаговая инструкция перед консультацией: как настроиться, составить список вопросов и организовать пространство.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="chto-proishodit-posle-sessii.html" class="art-card reveal is-collapsed-more" data-cat="practice">
+          <a href="/chto-proishodit-posle-sessii.html" class="art-card reveal is-collapsed-more" data-cat="practice">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
             </div>
             <h3>Что происходит после сессии Хроник Акаши: заземление и интеграция</h3>
             <p>Нормальные реакции тела и эмоций, правила заземления и как разворачиваются события в первые недели после чтения.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="knigi-hroniki-akashi.html" class="art-card reveal rd1 is-collapsed-more" data-cat="basics">
+          <a href="/knigi-hroniki-akashi.html" class="art-card reveal rd1 is-collapsed-more" data-cat="basics">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
             </div>
             <h3>Лучшие книги по Хроникам Акаши — ТОП-7 для глубокого понимания</h3>
             <p>Обзор 7 ключевых книг Линды Хау (Хоу), Роберта Шварца, Эрвина Ласло и Эдгара Кейси: с чего начать знакомство с темой.</p>
             <span class="art-arrow">Читать статью →</span>
           </a>
 
-          <a href="otzyvy-khroniki-akashi.html" class="art-card reveal rd2 is-collapsed-more" data-cat="reviews-pricing">
+          <a href="/otzyvy-khroniki-akashi.html" class="art-card reveal rd2 is-collapsed-more" data-cat="reviews-pricing">
             <div class="art-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
             <h3>Отзывы о чтении Хроник Акаши и чистке Рода с Еленой (скриншоты)</h3>
             <p>Большая подборка живых сообщений из Telegram и подробных историй изменений в деньгах, отношениях и реализации.</p>
@@ -1382,7 +1418,7 @@
               <span>Написать Елене в Telegram (@sprosiuakashi)</span>
             </a>
             <div class="contact-backup-row">
-              <button type="button" class="btn-copy-tg" data-copy-tg="@sprosiuakashi" aria-label="Скопировать ник @sprosiuakashi для поиска в Telegram">
+              <button type="button" class="btn-copy-tg" data-copy-tg="@sprosiuakashi">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
                 <span>Не открывается Telegram? Нажмите, чтобы скопировать ник @sprosiuakashi</span>
               </button>
@@ -1398,10 +1434,10 @@
         <h2>Индивидуальное чтение Хроник Акаши и системные расстановки онлайн</h2>
         <div>
           <p>
-            Консультация по <a href="chto-takoe-hroniki-akashi.html">Хроникам Акаши (акашическим записям и полю Акаши)</a> — это глубокая исследовательская и целительская работа с энергоинформационным пространством человека, направленная на выявление истинных причин повторяющихся жизненных сценариев. В отличие от шаблонных прогнозов, профессиональное чтение Хроник Акаши рассматривает человека как целостную систему: учитывается опыт Души в прошлых воплощениях, актуальные задачи текущего воплощения, влияние родовых программ и качество энергетических контрактов с близкими людьми, а при необходимости подключаются <a href="rasstavnovki-hroniki.html">расстановки через Хроники Акаши</a> и <a href="sistemnye-rasstanovki-online.html">системные расстановки онлайн</a>.
+            Консультация по <a href="/chto-takoe-hroniki-akashi.html">Хроникам Акаши (акашическим записям и полю Акаши)</a> — это глубокая исследовательская и целительская работа с энергоинформационным пространством человека, направленная на выявление истинных причин повторяющихся жизненных сценариев. В отличие от шаблонных прогнозов, профессиональное чтение Хроник Акаши рассматривает человека как целостную систему: учитывается опыт Души в прошлых воплощениях, актуальные задачи текущего воплощения, влияние родовых программ и качество энергетических контрактов с близкими людьми, а при необходимости подключаются <a href="/rasstanovki-hroniki.html">расстановки через Хроники Акаши</a> и <a href="/sistemnye-rasstanovki-online.html">системные расстановки онлайн</a>.
           </p>
           <p>
-            Обращаясь к проводнику Елене на сайте <a href="https://www.sprosiuakashi.com/">Спроси у Акаши</a>, вы можете пройти <a href="hroniki-akashi-raschet-online.html">бесплатный онлайн-расчёт кода Души по дате рождения</a>, записаться на бесплатную диагностическую встречу в Telegram и получить бережную дорожную карту по ключевым сферам: поиск <a href="prednaznachenie.html">истинного предназначения</a>, проработка <a href="dengi-bloki.html">финансовых блоков</a>, гармонизация <a href="otnosheniya.html">партнёрских отношений</a> и исцеление <a href="rodovye-programmy.html">родовых сценариев</a>.
+            Обращаясь к проводнику Елене на сайте <a href="/">Спроси у Акаши</a>, вы можете пройти <a href="/hroniki-akashi-raschet-online.html">бесплатный онлайн-расчёт кода Души по дате рождения</a>, записаться на бесплатную диагностическую встречу в Telegram и получить бережную дорожную карту по ключевым сферам: поиск <a href="/prednaznachenie.html">истинного предназначения</a>, проработка <a href="/dengi-bloki.html">финансовых блоков</a>, гармонизация <a href="/otnosheniya.html">партнёрских отношений</a> и исцеление <a href="/rodovye-programmy.html">родовых сценариев</a>.
           </p>
         </div>
       </div>
@@ -1438,29 +1474,34 @@
         <div>
           <div class="footer-heading">Ключевые темы</div>
           <ul class="footer-links">
-            <li><a href="hroniki-akashi-raschet-online.html">Расчёт по дате рождения онлайн</a></li>
-            <li><a href="chto-takoe-hroniki-akashi.html">Что такое Хроники Акаши</a></li>
-            <li><a href="prednaznachenie.html">Поиск предназначения Души</a></li>
-            <li><a href="dengi-bloki.html">Деньги и финансовые блоки</a></li>
-            <li><a href="otnosheniya.html">Кармические отношения</a></li>
-            <li><a href="rodovye-programmy.html">Родовые программы и сценарии</a></li>
-            <li><a href="voprosy-dlya-khronik.html">50+ вопросов к Хроникам</a></li>
-            <li><a href="proshlye-zhizni.html">Прошлые жизни и карма</a></li>
+            <li><a href="/hroniki-akashi-raschet-online.html">Расчёт по дате рождения онлайн</a></li>
+            <li><a href="/chto-takoe-hroniki-akashi.html">Что такое Хроники Акаши</a></li>
+            <li><a href="/prednaznachenie.html">Поиск предназначения Души</a></li>
+            <li><a href="/dengi-bloki.html">Деньги и финансовые блоки</a></li>
+            <li><a href="/otnosheniya.html">Кармические отношения</a></li>
+            <li><a href="/rodovye-programmy.html">Родовые программы и сценарии</a></li>
+            <li><a href="/sistemnye-rasstanovki-online.html">Системные расстановки онлайн</a></li>
+            <li><a href="/rasstanovki-hroniki.html">Расстановки через Хроники Акаши</a></li>
+            <li><a href="/voprosy-dlya-khronik.html">50+ вопросов к Хроникам</a></li>
+            <li><a href="/proshlye-zhizni.html">Прошлые жизни и карма</a></li>
           </ul>
         </div>
 
         <div>
           <div class="footer-heading">Практика и условия</div>
           <ul class="footer-links">
-            <li><a href="stoimost-sessii-hroniki-akashi.html">Стоимость и система донейшн</a></li>
-            <li><a href="otzyvy-khroniki-akashi.html">Все отзывы клиентов</a></li>
-            <li><a href="kak-podgotovitsya-k-sessii.html">Как подготовиться к сессии</a></li>
-            <li><a href="bezopasnost.html">Безопасность метода</a></li>
-            <li><a href="meditaciya-hroniki-akashi.html">Молитва и медитация входа</a></li>
-            <li><a href="knigi-hroniki-akashi.html">ТОП-7 книг об Акаши</a></li>
-            <li><a href="hroniki-akashi-samostoyatelno.html">Как войти самостоятельно</a></li>
-            <li><a href="hroniki-akashi-otzyvy-realnye.html">Разбор отзывов: правда или развод</a></li>
-            <li><a href="policy.html">Политика конфиденциальности</a></li>
+            <li><a href="/stoimost-sessii-hroniki-akashi.html">Стоимость и система донейшн</a></li>
+            <li><a href="/otzyvy-khroniki-akashi.html">Все отзывы клиентов</a></li>
+            <li><a href="/kak-podgotovitsya-k-sessii.html">Как подготовиться к сессии</a></li>
+            <li><a href="/chto-proishodit-posle-sessii.html">Что происходит после сессии</a></li>
+            <li><a href="/kak-vybrat-provodnika.html">Как выбрать проводника</a></li>
+            <li><a href="/bezopasnost.html">Безопасность метода</a></li>
+            <li><a href="/meditaciya-hroniki-akashi.html">Молитва и медитация входа</a></li>
+            <li><a href="/knigi-hroniki-akashi.html">ТОП-7 книг об Акаши</a></li>
+            <li><a href="/hroniki-akashi-samostoyatelno.html">Как войти самостоятельно</a></li>
+            <li><a href="/hroniki-akashi-i-pravoslavie.html">Хроники Акаши и православие</a></li>
+            <li><a href="/hroniki-akashi-otzyvy-realnye.html">Разбор отзывов: правда или развод</a></li>
+            <li><a href="/policy.html">Политика конфиденциальности</a></li>
           </ul>
         </div>
       </div>
@@ -1482,7 +1523,7 @@
   <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Просмотр скриншота отзыва" aria-hidden="true">
     <div class="lightbox-dialog">
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть изображение">×</button>
-      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" class="lightbox-img" id="lightbox-img" fetchpriority="low">
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="1" height="1" class="lightbox-img" id="lightbox-img" fetchpriority="low">
       <p class="lightbox-caption" id="lightbox-caption"></p>
     </div>
   </div>
@@ -1490,736 +1531,15 @@
   <!-- Cookie Consent Banner (152-ФЗ / GDPR) -->
   <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Уведомление об использовании файлов cookie">
     <p>
-      Мы используем файлы cookie и сервис Яндекс.Метрика для анализа работы сайта и улучшения качества материалов в соответствии с <a href="policy.html">Политикой конфиденциальности</a>.
+      Мы используем файлы cookie, а также сервисы Яндекс.Метрика и Google Analytics для анализа работы сайта и улучшения качества материалов в соответствии с <a href="/policy.html">Политикой конфиденциальности</a>.
     </p>
-    <button type="button" class="cookie-accept-btn" id="cookie-accept-btn">Понятно</button>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-accept-btn" id="cookie-accept-btn">Принять</button>
+      <button type="button" class="cookie-decline-btn" id="cookie-decline-btn">Отказаться</button>
+    </div>
   </div>
 
-  <!-- Interactive Scripts (Navigation, FAQ, Tagline Reveal, 22-Archetype Calculator, Quiz, Case Tabs, Article Filter, Lightbox, Scroll Spy, Analytics Goals) -->
-  <script>
-    (function() {
-      // 1. Floating Navigation Scrolled State & Mobile Drawer
-      const nav = document.getElementById('site-nav');
-      const burger = document.getElementById('nav-burger');
-      const drawer = document.getElementById('nav-mobile-drawer');
-
-      function onScrollNav() {
-        if (!nav) return;
-        if (window.scrollY > 24) {
-          nav.classList.add('scrolled');
-        } else {
-          nav.classList.remove('scrolled');
-        }
-      }
-      window.addEventListener('scroll', onScrollNav, { passive: true });
-      onScrollNav();
-
-      if (burger && drawer) {
-        burger.addEventListener('click', function() {
-          const isOpen = drawer.classList.toggle('open');
-          burger.classList.toggle('open', isOpen);
-          burger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
-          drawer.setAttribute('aria-hidden', isOpen ? 'false' : 'true');
-          document.body.style.overflow = isOpen ? 'hidden' : '';
-        });
-
-        drawer.querySelectorAll('a').forEach(function(link) {
-          link.addEventListener('click', function() {
-            drawer.classList.remove('open');
-            burger.classList.remove('open');
-            burger.setAttribute('aria-expanded', 'false');
-            drawer.setAttribute('aria-hidden', 'true');
-            document.body.style.overflow = '';
-          });
-        });
-      }
-
-      // 2. Smooth Grid FAQ Accordion (.faq-item.open)
-      const faqItems = document.querySelectorAll('.faq-item');
-      faqItems.forEach(function(item) {
-        const trigger = item.querySelector('.faq-trigger');
-        if (!trigger) return;
-        trigger.addEventListener('click', function() {
-          const isOpen = item.classList.contains('open');
-          faqItems.forEach(function(other) {
-            other.classList.remove('open');
-            const btn = other.querySelector('.faq-trigger');
-            if (btn) btn.setAttribute('aria-expanded', 'false');
-          });
-          if (!isOpen) {
-            item.classList.add('open');
-            trigger.setAttribute('aria-expanded', 'true');
-          }
-        });
-      });
-
-      // 3. Scroll-Scrubbed Tagline Word Opacity Reveal
-      const taglineEl = document.getElementById('tagline-reveal');
-      if (taglineEl) {
-        const words = taglineEl.textContent.trim().split(/\s+/);
-        taglineEl.innerHTML = words.map(function(w) {
-          return '<span class="tagline-word">' + w + '</span>';
-        }).join(' ');
-        const wordSpans = taglineEl.querySelectorAll('.tagline-word');
-
-        function updateTaglineReveal() {
-          const rect = taglineEl.getBoundingClientRect();
-          const winH = window.innerHeight || document.documentElement.clientHeight;
-          const start = winH * 0.85;
-          const end = winH * 0.25;
-          const progress = Math.max(0, Math.min(1, (start - rect.top) / (start - end)));
-          const activeCount = Math.round(progress * wordSpans.length);
-          wordSpans.forEach(function(span, idx) {
-            if (idx < activeCount) {
-              span.classList.add('active');
-            } else {
-              span.classList.remove('active');
-            }
-          });
-        }
-        window.addEventListener('scroll', updateTaglineReveal, { passive: true });
-        updateTaglineReveal();
-      }
-
-      // 4. Interactive 22-Archetype Karmic Code Calculator
-      const archetypes = {
-        1: { title: "Код 1 · Архетип Первопроходца и Созидателя", desc: "Мощная сила намерения, способность материализовать идеи и открывать новые пути. Ключевой урок Души: преодолеть сомнения в своей уникальности и научиться действовать из авторской позиции." },
-        2: { title: "Код 2 · Архетип Интуиции и Глубинной Эмпатии", desc: "Тонкое считывание людей, дипломатия и чувствование скрытых смыслов. Ключевой урок Души: научиться доверять внутреннему голосу и не растворяться в чужих эмоциях." },
-        3: { title: "Код 3 · Архетип Изобилия и Земного Творчества", desc: "Энергия процветания, красоты, созидания и материализации. Ключевой урок Души: разрешить себе принимать деньги и удовольствие от жизни без чувства вины и гиперконтроля." },
-        4: { title: "Код 4 · Архетип Мастера и Надёжной Опоры", desc: "Способность превращать хаос в прочную систему, руководить и создавать фундамент. Ключевой урок Души: ослабить жёсткий контроль и перестать тащить всё в одиночку." },
-        5: { title: "Код 5 · Архетип Хранителя Знаний и Учителя", desc: "Стремление к глубоким духовным и системным знаниям, способность понятно передавать суть. Ключевой урок Души: преодолеть синдром самозванца и вдохновлять личным примером." },
-        6: { title: "Код 6 · Архетип Гармонии и Выбора Сердца", desc: "Раскрытие потенциала через любовь, красоту и честный выбор своего пути. Ключевой урок Души: научиться выбирать сердцем, не завися от чужого одобрения." },
-        7: { title: "Код 7 · Архетип Движения и Целеустремлённости", desc: "Высокая динамика, лидерский импульс и способность вести за собой к большим целям. Ключевой урок Души: двигаться к результатам в потоке, а не через борьбу и выгорание." },
-        8: { title: "Код 8 · Архетип Кармического Баланса и Причин", desc: "Врождённое понимание причинно-следственных связей судьбы и законов больших денег. Ключевой урок Души: выйти из деления мира на «правильно и неправильно» и отпустить обиды." },
-        9: { title: "Код 9 · Архетип Мудреца и Глубинного Света", desc: "Древняя чуткая Душа с глубокой экспертизой и даром исцеляющего присутствия. Ключевой урок Души: не закрываться в одиночестве и смело делиться своей ценностью с миром." },
-        10: { title: "Код 10 · Архетип Потока и Доверия Судьбе", desc: "Способность оказываться в нужное время в нужном месте и ловить ветер перемен. Ключевой урок Души: отпустить тревожную суету и научиться слышать подсказки Поля." },
-        11: { title: "Код 11 · Архетип Высокого Потенциала и Силы", desc: "Колоссальный энергетический ресурс, харизма и способность трансформировать реальность. Ключевой урок Души: направлять свою мощь на созидание, не подавляя себя и близких." },
-        12: { title: "Код 12 · Архетип Нового Видения и Милосердия", desc: "Нестандартный взгляд на мир, тонкое целительство и бережная помощь людям. Ключевой урок Души: выйти из сценария спасательства и жертвенности, научившись ставить себя на первое место." },
-        13: { title: "Код 13 · Архетип Трансформации и Обновления", desc: "Способность смело отпускать отжившее, проводить через кризисы и начинать новые циклы. Ключевой урок Души: не держаться за старые формы из страха перемен." },
-        14: { title: "Код 14 · Архетип Душевного Баланса и Исцеления", desc: "Тонкий контакт с чувствами, искусством и гармонизацией пространства. Ключевой урок Души: избегать эмоциональных качелей и сохранять внутреннюю золотую середину." },
-        15: { title: "Код 15 · Архетип Проявленности и Магнетизма", desc: "Яркая харизма, видение скрытых мотивов людей и притяжение больших финансовых потоков. Ключевой урок Души: принять свою теневую часть и освободиться от созависимых связей." },
-        16: { title: "Код 16 · Архетип Духовного Пробуждения", desc: "Способность разрушать ложные иллюзии и выстраивать жизнь на честном духовном фундаменте. Ключевой урок Души: видеть в кризисах точку кратного роста, а не потерю." },
-        17: { title: "Код 17 · Архетип Звезды и Вдохновения", desc: "Яркий творческий канал, чувствительность к красоте и дар вдохновлять тысячи людей. Ключевой урок Души: выйти из тени, признать свою уникальность и позволить себе быть видимым." },
-        18: { title: "Код 18 · Архетип Глубинного Подсознания и Интуиции", desc: "Сильнейшая связь с тонким планом, снами и быстрой материализацией мыслей. Ключевой урок Души: очистить подсознание от фоновых страхов и тревожных фантазий." },
-        19: { title: "Код 19 · Архетип Солнца, Щедрости и Масштаба", desc: "Открытое сердце, лидерское тепло, способность создавать большие проекты и изобилие. Ключевой урок Души: светить без выгорания и чувства вины за свой успех." },
-        20: { title: "Код 20 · Архетип Родовой Силы и Пробуждения", desc: "Глубокая связь с родовой системой, яснознание и способность исцелять семейные сценарии. Ключевой урок Души: освободиться от родовых переплетений и жить своей судьбой." },
-        21: { title: "Код 21 · Архетип Миротворца и Свободы Границ", desc: "Масштабное мышление, лёгкость в международных проектах и свобода от внутренних рамок. Ключевой урок Души: убрать ограничивающие убеждения и позволить себе глобальный масштаб." },
-        22: { title: "Код 22 · Архетип Высшей Свободы и Доверия", desc: "Способность легко начинать с нуля, нестандартно мыслить и жить из внутренней радости. Ключевой урок Души: соединить внутреннюю свободу со взрослой опорой и ответственностью." }
-      };
-
-      let currentSoulCodeTitle = '';
-      let currentSoulDate = '';
-
-      const calcForm = document.getElementById('home-calc-form');
-      const dayIn = document.getElementById('home-dob-day');
-      const monthIn = document.getElementById('home-dob-month');
-      const yearIn = document.getElementById('home-dob-year');
-      const errBox = document.getElementById('home-calc-error');
-      const resBox = document.getElementById('home-calc-result');
-      const badgeEl = document.getElementById('home-calc-badge');
-      const titleEl = document.getElementById('home-calc-title');
-      const descEl = document.getElementById('home-calc-desc');
-      const ctaEl = document.getElementById('home-calc-cta');
-
-      const maxYear = new Date().getFullYear();
-      if (yearIn) yearIn.max = String(maxYear);
-
-      if (calcForm) {
-        [dayIn, monthIn, yearIn].forEach(function(inp) {
-          if (!inp) return;
-          inp.addEventListener('input', function() {
-            inp.removeAttribute('aria-invalid');
-            if (errBox) errBox.classList.remove('visible');
-          });
-        });
-
-        calcForm.addEventListener('submit', function(e) {
-          e.preventDefault();
-          const rawD = dayIn ? dayIn.value.trim() : '';
-          const rawM = monthIn ? monthIn.value.trim() : '';
-          const rawY = yearIn ? yearIn.value.trim() : '';
-          const d = /^\d+$/.test(rawD) ? parseInt(rawD, 10) : NaN;
-          const m = /^\d+$/.test(rawM) ? parseInt(rawM, 10) : NaN;
-          const y = /^\d+$/.test(rawY) ? parseInt(rawY, 10) : NaN;
-
-          const dayBad = isNaN(d) || d < 1 || d > 31;
-          const monthBad = isNaN(m) || m < 1 || m > 12;
-          const yearBad = isNaN(y) || y < 1920 || y > maxYear;
-          const dt = (!dayBad && !monthBad && !yearBad) ? new Date(y, m - 1, d) : null;
-          const isRealDate = !!(dt && dt.getFullYear() === y && dt.getMonth() === (m - 1) && dt.getDate() === d);
-
-          if (dayBad || monthBad || yearBad || !isRealDate) {
-            if (dayIn) dayIn.setAttribute('aria-invalid', (dayBad || !isRealDate) ? 'true' : 'false');
-            if (monthIn) monthIn.setAttribute('aria-invalid', (monthBad || !isRealDate) ? 'true' : 'false');
-            if (yearIn) yearIn.setAttribute('aria-invalid', yearBad ? 'true' : 'false');
-            if (errBox) {
-              errBox.textContent = (!dayBad && !monthBad && !yearBad && !isRealDate)
-                ? 'Такой даты не существует в календаре (проверьте число и месяц, например 30 или 31 февраля).'
-                : 'Пожалуйста, укажите корректную дату рождения: день (1–31), месяц (1–12) и год (1920–' + maxYear + ').';
-              errBox.classList.add('visible');
-            }
-            if (resBox) resBox.classList.remove('visible');
-            const firstInvalid = (dayBad || !isRealDate) ? dayIn : (monthBad ? monthIn : yearIn);
-            if (firstInvalid) firstInvalid.focus();
-            return;
-          }
-
-          [dayIn, monthIn, yearIn].forEach(function(inp) {
-            if (inp) inp.removeAttribute('aria-invalid');
-          });
-          if (errBox) errBox.classList.remove('visible');
-          const str = '' + d + m + y;
-          let sum = 0;
-          for (let i = 0; i < str.length; i++) {
-            sum += parseInt(str[i], 10);
-          }
-          while (sum > 22) {
-            let temp = 0;
-            const s = '' + sum;
-            for (let i = 0; i < s.length; i++) {
-              temp += parseInt(s[i], 10);
-            }
-            sum = temp;
-          }
-          if (sum < 1) sum = 1;
-
-          const romans = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII'];
-          const item = archetypes[sum] || archetypes[1];
-          const romanEl = document.getElementById('home-calc-roman');
-          const symbolEl = document.getElementById('home-calc-symbol');
-          const dateFormatted = (d < 10 ? '0' + d : d) + '.' + (m < 10 ? '0' + m : m) + '.' + y;
-          currentSoulCodeTitle = item.title;
-          currentSoulDate = dateFormatted;
-          if (romanEl) romanEl.textContent = romans[sum] || sum;
-          if (symbolEl) symbolEl.textContent = '✦ Старший Аркан ' + (romans[sum] || sum) + ' · Вибрация Души';
-          if (badgeEl) badgeEl.textContent = 'Дата рождения: ' + dateFormatted + ' · Код воплощения: ' + sum;
-          if (titleEl) titleEl.textContent = item.title;
-          if (descEl) descEl.textContent = item.desc + ' Дата рождения показывает стартовый вектор вашей Души, а конкретные кармические узлы и пути их решения мы разбираем индивидуально в Поле Акаши.';
-          if (ctaEl) {
-            const tgMsg = 'Здравствуйте, Елена! Рассчитал(а) на сайте свой базовый код Души (' + item.title + ', дата рождения ' + dateFormatted + '). Хочу записаться на бесплатную диагностику.';
-            ctaEl.href = 'https://t.me/sprosiuakashi?text=' + encodeURIComponent(tgMsg);
-          }
-          if (resBox) {
-            resBox.classList.add('visible');
-          }
-          trackGoal('calc_dob', { arcana: sum });
-        });
-      }
-
-      // 4b. Unified 3-Step Interactive Diagnostic Quiz
-      const quizData = {
-        money: {
-          sphere: 'Деньги и реализация',
-          badge: '✦ Диагностика сферы: Финансы и масштаб',
-          title: 'Вероятный источник: кармический обет нестяжательства или родовой потолок дохода',
-          desc: 'В Хрониках Акаши финансовый потолок чаще всего связан либо со старым обетом Души («большие деньги опасны»), либо с бессознательной лояльностью сценарию лишений в родовой системе.',
-          rootQuestion: 'Какой кармический обет или родовой запрет блокирует мой финансовый рост?'
-        },
-        love: {
-          sphere: 'Отношения и семья',
-          badge: '✦ Диагностика сферы: Отношения и союз',
-          title: 'Вероятный источник: незавершённый кармический контракт или женский сценарий Рода',
-          desc: 'Повторяющиеся типажи партнёров и страх близости указывают на незавершённый урок Души из прошлых воплощений или перенятую программу отношений мамы и бабушки.',
-          rootQuestion: 'Какой кармический контракт связывает меня с этим сценарием в отношениях?'
-        },
-        purpose: {
-          sphere: 'Предназначение и путь Души',
-          badge: '✦ Диагностика сферы: Предназначение и дары',
-          title: 'Вероятный источник: блокировка авторского канала Души и страх проявленности',
-          desc: 'Ощущение «я живу не свою жизнь» возникает, когда вы переросли старую социальную роль, а память Души зовёт к реализации врождённых талантов и передаче опыта.',
-          rootQuestion: 'В чём заключаются главные врождённые дары и задачи моей Души на это воплощение?'
-        },
-        ancestry: {
-          sphere: 'Родовые сценарии и энергия',
-          badge: '✦ Диагностика сферы: Энергия и Род',
-          title: 'Вероятный источник: системное переплетение и нарушение иерархии в Роду',
-          desc: 'Хронический упадок сил и ощущение чужого груза на плечах показывают, что вы бессознательно несёте тяжёлую судьбу или ответственность за кого-то из старших в родовой системе.',
-          rootQuestion: 'Чью судьбу или незавершённую боль в родовой системе я сейчас бессознательно замещаю?'
-        }
-      };
-
-      function buildQuizQuestions(sphereKey, step2Val, step3Val) {
-        const info = quizData[sphereKey] || quizData.money;
-        const list = [info.rootQuestion];
-
-        const isCycle = step2Val.indexOf('День сурка') !== -1;
-        const isWall = step2Val.indexOf('Невидимая стена') !== -1;
-        const isBurden = step2Val.indexOf('Чужой груз') !== -1;
-        const isFear = step2Val.indexOf('Страх шага') !== -1;
-
-        if (sphereKey === 'purpose' || sphereKey === 'money') {
-          if (isFear) {
-            list.push('Что блокирует возможность сменить работу?');
-            list.push('Что вызывает выгорание и как из него выйти?');
-          } else if (isBurden) {
-            list.push('Что вызывает выгорание и как из него выйти?');
-            list.push('Что блокирует возможность сменить работу?');
-          } else if (isWall) {
-            list.push('Что блокирует возможность сменить работу и пробить стеклянный потолок?');
-            list.push('Что вызывает выгорание и как из него выйти?');
-          } else {
-            list.push('Что вызывает выгорание и как из него выйти?');
-            list.push('Что блокирует возможность сменить работу?');
-          }
-        } else if (sphereKey === 'love') {
-          if (isCycle) {
-            list.push('Для какого урока пришли эти отношения и как завершить болезненный цикл?');
-          } else if (isWall) {
-            list.push('Какой внутренний барьер мешает перейти к тёплому, близкому и взаимному союзу?');
-          } else if (isBurden) {
-            list.push('Что вызывает эмоциональное выгорание в отношениях и какую программу Рода я повторяю?');
-          } else if (isFear) {
-            list.push('Какой страх близости или прошлый опыт блокирует возможность создать счастливую семью?');
-          }
-          list.push('Что мне важно исцелить, чтобы притянуть гармоничный и зрелый союз?');
-        } else {
-          list.push('Что вызывает выгорание и как из него выйти?');
-          if (isFear) {
-            list.push('Что блокирует возможность сменить работу и выйти из родового сценария в свою жизнь?');
-          } else {
-            list.push('Как снять с плеч чужую ответственность и занять своё законное место в Роду?');
-          }
-        }
-
-        if (step3Val.indexOf('Около года') !== -1) {
-          list.push('Как выйти из того состояния, в котором нахожусь сейчас?');
-        } else if (step3Val.indexOf('От 2 до 5 лет') !== -1) {
-          list.push('Как выйти из того состояния, в котором нахожусь сейчас, и сдвинуть затяжной потолок?');
-        } else if (step3Val.indexOf('Почти всю') !== -1) {
-          list.push('Как выйти из того состояния, в котором нахожусь сейчас, и закрыть этот многолетний сценарий?');
-        } else {
-          list.push('Как выйти из того состояния, в котором нахожусь сейчас, и раскрыть свой истинный потенциал?');
-        }
-
-        return list.map(function(q, i) {
-          return (i + 1) + '. ' + q;
-        });
-      }
-
-      const quizState = { step1: 'money', step2: '', step3: '' };
-      const qStepLabel = document.getElementById('home-quiz-step-label');
-      const qBarFill = document.getElementById('home-quiz-bar-fill');
-      const qSteps = [
-        document.getElementById('home-q-step-1'),
-        document.getElementById('home-q-step-2'),
-        document.getElementById('home-q-step-3'),
-        document.getElementById('home-q-result')
-      ];
-
-      function setQuizStep(idx) {
-        qSteps.forEach(function(el, i) {
-          if (!el) return;
-          el.classList.toggle('active', i === idx);
-        });
-        if (idx < 3) {
-          if (qStepLabel) qStepLabel.textContent = 'Экспресс-диагностика запроса · Шаг ' + (idx + 1) + ' из 3';
-          if (qBarFill) qBarFill.style.width = ((idx + 1) * 33.33) + '%';
-        } else {
-          if (qStepLabel) qStepLabel.textContent = 'Результат экспресс-диагностики вашего запроса';
-          if (qBarFill) qBarFill.style.width = '100%';
-        }
-      }
-
-      document.querySelectorAll('[data-home-step]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          const step = parseInt(btn.getAttribute('data-home-step'), 10);
-          const val = btn.getAttribute('data-home-val');
-          if (step === 1) {
-            quizState.step1 = val;
-            setQuizStep(1);
-          } else if (step === 2) {
-            quizState.step2 = val;
-            setQuizStep(2);
-          } else if (step === 3) {
-            quizState.step3 = val;
-            const info = quizData[quizState.step1] || quizData.money;
-            const rBadge = document.getElementById('home-res-badge');
-            const rTitle = document.getElementById('home-res-title');
-            const rDesc = document.getElementById('home-res-desc');
-            const rQuest = document.getElementById('home-res-questions');
-            const rBtn = document.getElementById('home-res-tg-btn');
-            const dynamicQuestions = buildQuizQuestions(quizState.step1, quizState.step2, quizState.step3);
-
-            if (rBadge) rBadge.textContent = info.badge;
-            if (rTitle) rTitle.textContent = info.title;
-            if (rDesc) rDesc.textContent = info.desc + ' Ваш ключевой маркер («' + quizState.step2 + '») и длительность сценария («' + quizState.step3 + '») показывают, что решение лежит глубже уровня обычной логики.';
-            if (rQuest) {
-              rQuest.innerHTML = dynamicQuestions.map(function(line) {
-                return '<div>' + line + '</div>';
-              }).join('');
-            }
-            if (rBtn) {
-              const codePart = currentSoulCodeTitle ? ' Мой код Души: ' + currentSoulCodeTitle + ' (' + currentSoulDate + ').' : '';
-              const msg = 'Здравствуйте, Елена! Прошёл(ла) диагностику на сайте.' + codePart + ' Сфера: ' + info.sphere + '. Ощущение: «' + quizState.step2 + '». Длительность: «' + quizState.step3 + '».\nМои вопросы к Полю:\n' + dynamicQuestions.join('\n') + '\nХочу записаться на бесплатную 15–20-минутную диагностику.';
-              rBtn.href = 'https://t.me/sprosiuakashi?text=' + encodeURIComponent(msg);
-            }
-            setQuizStep(3);
-          }
-        });
-      });
-
-      document.querySelectorAll('[data-home-back]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          const targetIdx = parseInt(btn.getAttribute('data-home-back'), 10);
-          setQuizStep(isNaN(targetIdx) ? 0 : targetIdx);
-        });
-      });
-
-      function copyTextWithFallback(text, onSuccess, onFail) {
-        function legacyCopy() {
-          try {
-            const ta = document.createElement('textarea');
-            ta.value = text;
-            ta.setAttribute('readonly', '');
-            ta.style.position = 'fixed';
-            ta.style.top = '-9999px';
-            ta.style.left = '-9999px';
-            document.body.appendChild(ta);
-            ta.select();
-            const ok = document.execCommand('copy');
-            document.body.removeChild(ta);
-            return !!ok;
-          } catch (err) {
-            return false;
-          }
-        }
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(text).then(onSuccess).catch(function() {
-            if (legacyCopy()) {
-              onSuccess();
-            } else {
-              onFail();
-            }
-          });
-        } else if (legacyCopy()) {
-          onSuccess();
-        } else {
-          onFail();
-        }
-      }
-
-      const qCopyBtn = document.getElementById('home-quiz-copy-btn');
-      if (qCopyBtn) {
-        qCopyBtn.addEventListener('click', function() {
-          const rQuest = document.getElementById('home-res-questions');
-          const textToCopy = rQuest ? Array.prototype.map.call(rQuest.children, function(el) { return el.textContent; }).join('\n') : '';
-          if (!textToCopy) return;
-          const span = qCopyBtn.querySelector('span');
-          const orig = span ? (span.getAttribute('data-orig') || span.textContent) : '';
-          if (span && !span.getAttribute('data-orig')) span.setAttribute('data-orig', orig);
-          function onSuccess() {
-            if (span) span.textContent = '✓ Вопросы скопированы в буфер';
-            setTimeout(function() {
-              if (span) span.textContent = orig;
-            }, 3000);
-          }
-          function onFail() {
-            if (span) span.textContent = 'Выделите и скопируйте список вопросов выше';
-            setTimeout(function() {
-              if (span) span.textContent = orig;
-            }, 3500);
-          }
-          copyTextWithFallback(textToCopy, onSuccess, onFail);
-        });
-      }
-
-      const qResetBtn = document.getElementById('home-quiz-reset-btn');
-      if (qResetBtn) {
-        qResetBtn.addEventListener('click', function() {
-          setQuizStep(0);
-        });
-      }
-
-      // 5. Case Study Interactive 4-Sphere Tabs
-      const caseTabBtns = document.querySelectorAll('.case-tab-btn');
-      const casePanels = document.querySelectorAll('.case-panel');
-      caseTabBtns.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          const targetId = btn.getAttribute('data-case-target');
-          caseTabBtns.forEach(function(b) {
-            const active = b === btn;
-            b.classList.toggle('active', active);
-            b.setAttribute('aria-selected', active ? 'true' : 'false');
-          });
-          casePanels.forEach(function(panel) {
-            panel.classList.toggle('active', panel.id === targetId);
-          });
-        });
-      });
-
-      // 6. Reviews Toggle + Knowledge Base Category Filter (21 Articles)
-      const reviewsToggleBtn = document.getElementById('toggle-more-reviews');
-      const extraReviewCards = document.querySelectorAll('[data-review-extra="true"]');
-      if (reviewsToggleBtn && extraReviewCards.length) {
-        let reviewsExpanded = false;
-        reviewsToggleBtn.addEventListener('click', function() {
-          reviewsExpanded = !reviewsExpanded;
-          extraReviewCards.forEach(function(card) {
-            card.classList.toggle('is-collapsed-more', !reviewsExpanded);
-            if (reviewsExpanded) card.classList.add('visible');
-          });
-          reviewsToggleBtn.setAttribute('aria-expanded', reviewsExpanded ? 'true' : 'false');
-          const span = reviewsToggleBtn.querySelector('span');
-          if (span) {
-            span.textContent = reviewsExpanded
-              ? 'Свернуть дополнительные отзывы ↑'
-              : 'Показать ещё 3 скриншота отзывов ↓';
-          }
-        });
-      }
-
-      const artFilterBtns = document.querySelectorAll('.art-filter-btn');
-      const artCards = document.querySelectorAll('#articles-grid .art-card');
-      const artMoreWrap = document.getElementById('articles-more-wrap');
-      const artMoreBtn = document.getElementById('toggle-more-articles');
-      let articlesExpanded = false;
-      let currentArtFilter = 'all';
-
-      function applyArticlesState() {
-        artCards.forEach(function(card, idx) {
-          const cat = card.getAttribute('data-cat');
-          const match = currentArtFilter === 'all' || cat === currentArtFilter;
-          card.classList.toggle('is-hidden', !match);
-          if (currentArtFilter === 'all') {
-            card.classList.toggle('is-collapsed-more', !articlesExpanded && idx >= 6);
-          } else {
-            card.classList.remove('is-collapsed-more');
-          }
-          if (match) card.classList.add('visible');
-        });
-        if (artMoreWrap) {
-          artMoreWrap.classList.toggle('is-hidden', currentArtFilter !== 'all');
-        }
-        if (artMoreBtn) {
-          artMoreBtn.setAttribute('aria-expanded', articlesExpanded ? 'true' : 'false');
-          const span = artMoreBtn.querySelector('span');
-          if (span) {
-            span.textContent = articlesExpanded
-              ? 'Свернуть список до 6 основных статей ↑'
-              : 'Показать все 21 статью базы знаний (+15) ↓';
-          }
-        }
-      }
-
-      artFilterBtns.forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          currentArtFilter = btn.getAttribute('data-art-filter') || 'all';
-          artFilterBtns.forEach(function(b) {
-            const active = b === btn;
-            b.classList.toggle('active', active);
-            b.setAttribute('aria-selected', active ? 'true' : 'false');
-          });
-          applyArticlesState();
-        });
-      });
-
-      if (artMoreBtn) {
-        artMoreBtn.addEventListener('click', function() {
-          articlesExpanded = !articlesExpanded;
-          applyArticlesState();
-        });
-      }
-
-      // 7. Scroll-Spy Active Navigation State (CSS scroll-target-group + IntersectionObserver fallback)
-      const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
-      const spySections = [];
-      navLinks.forEach(function(link) {
-        const id = link.getAttribute('href').slice(1);
-        const sec = document.getElementById(id);
-        if (sec) spySections.push({ id: id, el: sec, link: link });
-      });
-
-      if (CSS.supports('scroll-target-group: auto')) {
-        function syncAriaCurrent() {
-          const currentLink = document.querySelector('.nav-links a:target-current');
-          navLinks.forEach(function(l) {
-            if (l === currentLink) {
-              l.setAttribute('aria-current', 'true');
-            } else {
-              l.removeAttribute('aria-current');
-            }
-          });
-        }
-        syncAriaCurrent();
-        document.addEventListener('scrollend', syncAriaCurrent, { passive: true });
-      } else if (spySections.length) {
-        const spyObserver = new IntersectionObserver(function(entries) {
-          entries.forEach(function(entry) {
-            if (!entry.isIntersecting) return;
-            const id = entry.target.getAttribute('id');
-            spySections.forEach(function(item) {
-              const isActive = item.id === id;
-              item.link.classList.toggle('active', isActive);
-              if (isActive) {
-                item.link.setAttribute('aria-current', 'true');
-              } else {
-                item.link.removeAttribute('aria-current');
-              }
-            });
-          });
-        }, { rootMargin: '-50% 0px -50% 0px', threshold: 0 });
-
-        spySections.forEach(function(item) {
-          spyObserver.observe(item.el);
-        });
-      }
-
-      // 8. Click-to-Zoom Lightbox for Telegram Review Screenshots
-      const lbOverlay = document.getElementById('lightbox-overlay');
-      const lbImg = document.getElementById('lightbox-img');
-      const lbCaption = document.getElementById('lightbox-caption');
-      const lbClose = document.getElementById('lightbox-close');
-
-      function closeLightbox() {
-        if (!lbOverlay) return;
-        lbOverlay.classList.remove('open');
-        lbOverlay.setAttribute('aria-hidden', 'true');
-        document.body.style.overflow = '';
-      }
-
-      document.querySelectorAll('.tg-review-card img').forEach(function(img) {
-        img.setAttribute('tabindex', '0');
-        img.setAttribute('role', 'button');
-        function openImg() {
-          if (!lbOverlay || !lbImg) return;
-          lbImg.src = img.getAttribute('src');
-          lbImg.alt = img.getAttribute('alt') || 'Скриншот отзыва из Telegram';
-          const card = img.closest('.tg-review-card');
-          const author = card ? card.querySelector('.tg-review-author') : null;
-          if (lbCaption) lbCaption.textContent = author ? author.textContent : (img.getAttribute('alt') || '');
-          lbOverlay.classList.add('open');
-          lbOverlay.setAttribute('aria-hidden', 'false');
-          document.body.style.overflow = 'hidden';
-          if (lbClose) lbClose.focus();
-        }
-        img.addEventListener('click', openImg);
-        img.addEventListener('keydown', function(e) {
-          if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            openImg();
-          }
-        });
-      });
-
-      if (lbClose) lbClose.addEventListener('click', closeLightbox);
-      if (lbOverlay) {
-        lbOverlay.addEventListener('click', function(e) {
-          if (e.target === lbOverlay) closeLightbox();
-        });
-      }
-      document.addEventListener('keydown', function(e) {
-        if (e.key === 'Escape' && lbOverlay && lbOverlay.classList.contains('open')) {
-          closeLightbox();
-        }
-      });
-
-      // 9. Backup Copy Button for @sprosiuakashi
-      document.querySelectorAll('[data-copy-tg]').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          const handle = btn.getAttribute('data-copy-tg') || '@sprosiuakashi';
-          const span = btn.querySelector('span');
-          const originalText = span ? span.getAttribute('data-orig') || span.textContent : '';
-          if (span && !span.getAttribute('data-orig')) {
-            span.setAttribute('data-orig', originalText);
-          }
-          function showCopied() {
-            btn.classList.add('copied');
-            if (span) span.textContent = '✓ Ник @sprosiuakashi скопирован в буфер обмена';
-            setTimeout(function() {
-              btn.classList.remove('copied');
-              if (span) span.textContent = originalText;
-            }, 3200);
-          }
-          function showManualFallback() {
-            btn.classList.remove('copied');
-            if (span) span.textContent = 'Скопируйте вручную: ' + handle;
-            setTimeout(function() {
-              if (span) span.textContent = originalText;
-            }, 4000);
-          }
-          copyTextWithFallback(handle, showCopied, showManualFallback);
-        });
-      });
-
-      // 10. Cookie Consent Banner (localStorage)
-      const cookieBanner = document.getElementById('cookie-banner');
-      const cookieAccept = document.getElementById('cookie-accept-btn');
-      try {
-        if (cookieBanner && !localStorage.getItem('akashi_cookie_accepted')) {
-          setTimeout(function() {
-            cookieBanner.classList.add('visible');
-          }, 900);
-        }
-        if (cookieAccept && cookieBanner) {
-          cookieAccept.addEventListener('click', function() {
-            localStorage.setItem('akashi_cookie_accepted', '1');
-            cookieBanner.classList.remove('visible');
-          });
-        }
-      } catch (err) {}
-
-      // 11. Scroll Reveal (.reveal -> .visible)
-      const reveals = document.querySelectorAll('.reveal');
-      if ('IntersectionObserver' in window) {
-        const observer = new IntersectionObserver(function(entries) {
-          entries.forEach(function(entry) {
-            if (entry.isIntersecting) {
-              entry.target.classList.add('visible');
-              observer.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.1, rootMargin: '0px 0px -32px 0px' });
-
-        reveals.forEach(function(el) { observer.observe(el); });
-      } else {
-        reveals.forEach(function(el) { el.classList.add('visible'); });
-      }
-
-      // 12. Conversion & Micro-Conversion Event Tracking (Yandex.Metrika + GA4)
-      function trackGoal(goalName, extraParams) {
-        const params = Object.assign({ path: window.location.pathname }, extraParams || {});
-        if (typeof gtag === 'function') {
-          gtag('event', goalName === 'lead' ? 'generate_lead' : goalName, Object.assign({
-            'event_category': 'conversion',
-            'event_label': params.cta_location || window.location.pathname,
-            'transport_type': 'beacon'
-          }, extraParams || {}));
-        }
-        if (typeof ym === 'function') {
-          ym(112518581, 'reachGoal', goalName, params);
-        }
-      }
-
-      function getCtaLocation(link) {
-        if (link.closest('#nav-mobile-drawer')) return 'mobile_drawer';
-        if (link.closest('#site-nav')) return 'nav';
-        if (link.closest('.mobile-sticky-cta')) return 'mobile_sticky';
-        if (link.closest('.hero')) return 'hero';
-        if (link.closest('#calculator, #dob-calculator')) return 'calculator';
-        if (link.closest('#home-diagnostic-quiz, #diagnostic-quiz')) return 'quiz';
-        if (link.closest('#formats')) return 'formats';
-        if (link.closest('#faq, .faq-block')) return 'faq';
-        if (link.closest('#contact')) return 'final_cta';
-        if (link.closest('.cta-block')) return 'article_cta';
-        if (link.closest('.site-footer')) return 'footer';
-        return 'article_inline';
-      }
-
-      document.addEventListener('click', function(e) {
-        const tgLink = e.target.closest('a[href*="t.me/sprosiuakashi"]');
-        if (tgLink) {
-          const ctaLocation = getCtaLocation(tgLink);
-          trackGoal('lead', { cta_location: ctaLocation });
-          trackGoal('lead_' + ctaLocation, { cta_location: ctaLocation });
-        } else if (e.target.closest('a[href*="t.me/tribute"]')) {
-          trackGoal('tribute_click');
-        } else if (e.target.closest('[data-copy-tg]')) {
-          trackGoal('copy_tg_handle');
-        } else if (e.target.closest('.quiz-opt-btn[data-step="3"], [data-home-step="3"]')) {
-          trackGoal('quiz_complete');
-        }
-      });
-    })();
-  </script>
+  <script src="/app.js?v=20261209-2" defer></script>
+  <script src="/calculator.js?v=20261209-2" defer></script>
 </body>
 </html>
