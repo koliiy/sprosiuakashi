@@ -1,0 +1,66 @@
+<h2>{{ formatsTitle }}</h2>
+
+<div class="pricing-grid">
+  {%- for card in cards %}
+  <div class="price-card{{ ' featured' if card.featured else '' }}">
+    <span class="price-badge">{{ card.badge }}</span>
+    <h3>{{ card.title }}</h3>
+    <div class="price-val">{{ card.priceValue }} <span class="price-unit">{{ card.priceUnit }}</span></div>
+    <p class="price-desc">{{ card.description | inlineMd | safe }}</p>
+    <ul class="price-features">
+      {%- for feat in card.features %}
+      <li>{{ feat | inlineMd | safe }}</li>
+      {%- endfor %}
+    </ul>
+    <a href="{{ card.ctaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="card-btn{{ '' if card.featured else ' secondary' }}">{{ card.ctaText }}</a>
+  </div>
+  {%- endfor %}
+</div>
+
+<h2>{{ includedTitle }}</h2>
+<ul class="list-styled">
+  {%- for item in includedItems %}
+  <li>{{ item | inlineMd | safe }}</li>
+  {%- endfor %}
+</ul>
+
+<h2>{{ comparisonTitle }}</h2>
+<p>{{ comparisonIntro | inlineMd | safe }}</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="{{ comparisonAriaLabel }}">
+  <table class="comparison-table">
+    <thead>
+      <tr>
+        {%- for h in comparisonHeaders %}
+        <th>{{ h }}</th>
+        {%- endfor %}
+      </tr>
+    </thead>
+    <tbody>
+      {%- for row in comparisonRows %}
+      <tr>
+        {%- for cell in row %}
+        <td>{{ cell | inlineMd | safe }}</td>
+        {%- endfor %}
+      </tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>
+
+<div class="donation-philosophy">
+  <h3>{{ philosophyTitle }}</h3>
+  {%- for p in philosophyParagraphs %}
+  <p>{{ p | inlineMd | safe }}</p>
+  {%- endfor %}
+</div>
+
+<div class="payment-tribute-box">
+  <div class="payment-badge">{{ tributeBadge }}</div>
+  <h3>{{ tributeTitle }}</h3>
+  <p>{{ tributeIntro | inlineMd | safe }}</p>
+  <ul class="list-styled mb-0">
+    {%- for item in tributeItems %}
+    <li>{{ item | inlineMd | safe }}</li>
+    {%- endfor %}
+  </ul>
+</div>

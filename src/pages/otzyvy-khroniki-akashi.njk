@@ -1,0 +1,61 @@
+<h2>{{ reviewsSectionTitle }}</h2>
+<p>{{ reviewsSectionIntro | inlineMd | safe }}</p>
+
+<div class="review-grid">
+  {%- for rev in mainReviews %}
+  <div class="review-card">
+    <div class="review-stars">★★★★★</div>
+    <div class="review-quote">{{ rev.quote }}</div>
+    <div class="review-meta">
+      <span class="review-name">{{ rev.name }}</span>
+      <span class="review-topic">{{ rev.topic }}</span>
+    </div>
+  </div>
+  {%- endfor %}
+</div>
+
+<h2>{{ cleaningSectionTitle }}</h2>
+<p>{{ cleaningSectionIntro | inlineMd | safe }}</p>
+<ul class="list-styled">
+  {%- for bullet in cleaningBullets %}
+  <li>{{ bullet | inlineMd | safe }}</li>
+  {%- endfor %}
+</ul>
+
+<div class="review-grid mt-24">
+  {%- for rev in cleaningReviews %}
+  <div class="review-card">
+    <div class="review-stars">★★★★★</div>
+    <div class="review-quote">{{ rev.quote }}</div>
+    <div class="review-meta">
+      <span class="review-name">{{ rev.name }}</span>
+      <span class="review-topic">{{ rev.topic }}</span>
+    </div>
+  </div>
+  {%- endfor %}
+</div>
+
+<h2>{{ screenshotsTitle }}</h2>
+<p>{{ screenshotsIntro | inlineMd | safe }}</p>
+
+<div class="tg-reviews-grid">
+  {%- for shot in screenshots %}
+  <div class="tg-review-img">
+    <img src="{{ shot.image }}" alt="{{ shot.alt }}" loading="lazy" decoding="async" width="{{ shot.width or 600 }}" height="{{ shot.height or 450 }}">
+  </div>
+  {%- endfor %}
+</div>
+
+<div class="highlight-box">
+  <p>{{ highlightQuote | replace('\n', '<br>') | safe }}</p>
+</div>
+
+<h2>{{ notedTitle }}</h2>
+{%- for p in notedParagraphs %}
+<p>{{ p | inlineMd | safe }}</p>
+{%- endfor %}
+
+<h2>{{ forWhomTitle }}</h2>
+{%- for p in forWhomParagraphs %}
+<p>{{ p | inlineMd | safe }}</p>
+{%- endfor %}

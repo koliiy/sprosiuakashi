@@ -1,0 +1,57 @@
+    <section class="calc-section" id="calculator">
+      <div class="container">
+        <div class="calc-card reveal">
+          <div class="calc-header-grid">
+            <div>
+              <div class="badge">{{ home.calculatorSection.badge }}</div>
+              <h2 class="stitle">{{ home.calculatorSection.title | inlineMd | safe }}</h2>
+            </div>
+            <p>{{ home.calculatorSection.description | inlineMd | safe }}</p>
+          </div>
+
+          <form class="calc-form" id="home-calc-form" novalidate>
+            <div class="calc-field">
+              <label for="home-dob-day">День рождения</label>
+              <input type="number" id="home-dob-day" name="dob_day" inputmode="numeric" aria-describedby="home-calc-error" class="calc-input" placeholder="Например, 14" min="1" max="31" required>
+            </div>
+            <div class="calc-field">
+              <label for="home-dob-month">Месяц</label>
+              <input type="number" id="home-dob-month" name="dob_month" inputmode="numeric" aria-describedby="home-calc-error" class="calc-input" placeholder="Например, 8" min="1" max="12" required>
+            </div>
+            <div class="calc-field">
+              <label for="home-dob-year">Год рождения</label>
+              <input type="number" id="home-dob-year" name="dob_year" inputmode="numeric" aria-describedby="home-calc-error" class="calc-input" placeholder="Например, 1989" min="1920" max="2026" required>
+            </div>
+            <div class="calc-submit-wrap">
+              <button type="submit" class="btn-tg" id="dob-calc-btn">
+                <span>{{ home.calculatorSection.submitText }}</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="calc-error" id="home-calc-error" role="alert" aria-live="polite">
+            Пожалуйста, укажите корректную дату рождения: день (1–31), месяц (1–12) и четырёхзначный год (например, 1989).
+          </div>
+
+          <div class="calc-result-box" id="home-calc-result" aria-live="polite">
+            <div class="arcana-seal-row">
+              <div class="arcana-roman-seal" id="home-calc-roman">I</div>
+              <div class="arcana-meta">
+                <span class="arcana-meta-label" id="home-calc-symbol">✦ Сакральный Аркан Воплощения</span>
+                <span class="arcana-meta-sub" id="home-calc-badge">Ваш результат</span>
+              </div>
+            </div>
+            <h3 class="calc-result-title" id="home-calc-title">Архетип Души</h3>
+            <p class="calc-result-desc" id="home-calc-desc"></p>
+            <div class="calc-result-actions">
+              <a href="{{ '' | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-tg" id="home-calc-cta">
+                <span>{{ home.calculatorSection.ctaText }}</span>
+              </a>
+              <a href="#home-diagnostic-quiz" class="btn-ghost">
+                <span>{{ home.calculatorSection.quizLinkText }}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>

@@ -1,0 +1,8 @@
+<h2>{{ topTitle }}</h2>
+<div class="definition-card">
+  <p>{{ topDefinition | inlineMd | safe }}</p>
+</div>
+
+{% include "partials/online-calculator.njk" %}
+
+{{ bodyMarkdown | markdown | enhanceArticleHtml | safe }}

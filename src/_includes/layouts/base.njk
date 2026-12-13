@@ -1,0 +1,283 @@
+{%- from "partials/icons.njk" import tgIcon -%}
+{%- set pageUrl = canonicalPath or page.url -%}
+{%- set fullUrl = site.siteUrl + pageUrl -%}
+<!DOCTYPE html>
+<html lang="ru" prefix="og: https://ogp.me/ns#">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FCFAFF">
+  <title>{{ seoTitle }}</title>
+  <meta name="description" content="{{ seoDescription }}">
+  {%- if seoKeywords %}
+  <meta name="keywords" content="{{ seoKeywords }}">
+  {%- endif %}
+  {%- if not is404 %}
+  <meta name="author" content="{{ site.authorMeta }}">
+  {%- endif %}
+  {%- if noindex %}
+  <meta name="robots" content="noindex, follow">
+  {%- elif isHome %}
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  {%- else %}
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  {%- endif %}
+  {%- if not is404 %}
+  <link rel="canonical" href="{{ fullUrl }}">
+  {%- endif %}
+
+  <!-- Favicons -->
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="{{ 'website' if (isHome or isPolicy or is404) else 'article' }}">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:title" content="{{ seoTitle }}">
+  <meta property="og:description" content="{{ ogDescription or seoDescription }}">
+  {%- if not is404 %}
+  <meta property="og:url" content="{{ fullUrl }}">
+  {%- endif %}
+  <meta property="og:site_name" content="{{ site.brandName }}">
+  <meta property="og:image" content="{{ site.siteUrl }}{{ site.ogImage }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="{{ site.ogImageAlt }}">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ seoTitle }}">
+  <meta name="twitter:description" content="{{ seoDescription }}">
+  <meta name="twitter:image" content="{{ site.siteUrl }}{{ site.ogImage }}">
+  <meta name="twitter:image:alt" content="{{ site.ogImageAlt }}">
+
+  <!-- Typography & Styles -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css?v={{ site.assetVersion }}">
+
+  {%- if isHome %}
+  <script type="application/ld+json">
+{{ home | buildHomeSchema(site) | jsonLd | safe }}
+  </script>
+  {%- elif not is404 and breadcrumbTitle %}
+    {%- set schemaInput = {
+      isPolicy: isPolicy,
+      schemaPreset: schemaPreset,
+      seoTitle: seoTitle,
+      seoDescription: seoDescription,
+      breadcrumbTitle: breadcrumbTitle,
+      datePublished: datePublished,
+      dateModified: dateModified,
+      faq: faq
+    } %}
+    {%- for schemaObj in schemaInput | buildArticleSchemas(site, pageUrl) %}
+  <script type="application/ld+json">
+{{ schemaObj | jsonLd | safe }}
+  </script>
+    {%- endfor %}
+  {%- endif %}
+
+  <!-- Consent opt-out pre-check + Yandex.Metrika counter -->
+  <script>
+    (function() {
+      try {
+        if (localStorage.getItem('akashi_cookie_accepted') === 'declined') {
+          window['ga-disable-{{ site.gaMeasurementId }}'] = true;
+          window['disableYaCounter{{ site.yandexMetrikaId }}'] = true;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id={{ site.yandexMetrikaId }}', 'ym');
+
+    ym({{ site.yandexMetrikaId }}, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/{{ site.yandexMetrikaId }}" width="1" height="1" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.gaMeasurementId }}"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', '{{ site.gaMeasurementId }}');
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Перейти к основному содержанию</a>
+  {%- if not isHome %}
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+  {%- endif %}
+
+  <!-- ─── FLOATING PILL NAVIGATION ─── -->
+  <header class="site-header">
+  <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+    <div class="nav-inner">
+      <a href="{{ '#top' if isHome else '/' }}" class="nav-logo" aria-label="{{ site.brandName }} — На главную">
+        <span class="nav-logo-star" aria-hidden="true">✦</span>
+        <span>{{ site.brandName }}</span>
+      </a>
+
+      {%- if isHome %}
+      <ul class="nav-links">
+        <li><a href="#pain">Запросы</a></li>
+        <li><a href="#solution">О методе</a></li>
+        <li><a href="#calculator">Код души</a></li>
+        <li><a href="#case">Кейсы</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#formats">Стоимость</a></li>
+        <li><a href="#faq">Вопросы</a></li>
+        <li><a href="#articles">База знаний</a></li>
+      </ul>
+      {%- else %}
+      <ul class="nav-links">
+        <li><a href="/#pain">Запросы</a></li>
+        <li><a href="/#solution">О методе</a></li>
+        <li><a href="/hroniki-akashi-raschet-online.html">Код души</a></li>
+        <li><a href="/#case">Кейсы</a></li>
+        <li><a href="/otzyvy-khroniki-akashi.html">Отзывы</a></li>
+        <li><a href="/stoimost-sessii-hroniki-akashi.html">Стоимость</a></li>
+        <li><a href="/#faq">Вопросы</a></li>
+        <li><a href="/#articles">База знаний</a></li>
+      </ul>
+      {%- endif %}
+
+      <div class="nav-right">
+        <a href="{{ site.navCtaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="nav-cta-link">
+          {{ tgIcon(16, 16) }}
+          <span>{{ site.navCtaText }}</span>
+        </a>
+        <button type="button" class="nav-burger" id="nav-burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+  </header>
+
+  <!-- Mobile Full-Height Drawer -->
+  <div class="nav-mobile-drawer" id="nav-mobile-drawer" aria-hidden="true">
+    {%- if isHome %}
+    <a href="#pain">С какими запросами работаю <span>→</span></a>
+    <a href="#solution">Как работает метод <span>→</span></a>
+    <a href="#calculator">Расчёт кода души онлайн <span>→</span></a>
+    <a href="#case">История трансформации <span>→</span></a>
+    <a href="#reviews">Отзывы клиентов <span>→</span></a>
+    <a href="#about">О проводнике Елене <span>→</span></a>
+    <a href="#formats">Форматы и донейшн <span>→</span></a>
+    <a href="#faq">Частые вопросы <span>→</span></a>
+    <a href="#articles">База знаний и разделы <span>→</span></a>
+    {%- else %}
+    <a href="/">Главная страница <span>→</span></a>
+    <a href="/#pain">С какими запросами работаю <span>→</span></a>
+    <a href="/#solution">Как работает метод <span>→</span></a>
+    <a href="/hroniki-akashi-raschet-online.html">Расчёт кода души онлайн <span>→</span></a>
+    <a href="/otzyvy-khroniki-akashi.html">Отзывы клиентов <span>→</span></a>
+    <a href="/stoimost-sessii-hroniki-akashi.html">Форматы и донейшн <span>→</span></a>
+    <a href="/#faq">Частые вопросы <span>→</span></a>
+    <a href="/#articles">База знаний и разделы <span>→</span></a>
+    {%- endif %}
+    <a href="{{ site.navCtaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="mob-cta">{{ site.mobileDrawerCtaText }}</a>
+  </div>
+
+  {{ content | safe }}
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">✦ {{ site.brandName }}</div>
+          <p class="footer-desc">{{ site.footerDescription }}</p>
+          <a href="{{ '' | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="footer-tg-link">
+            <span>Telegram-канал и связь: @{{ site.telegramHandle }} →</span>
+          </a>
+        </div>
+
+        <div>
+          <div class="footer-heading">Разделы сайта</div>
+          <ul class="footer-links">
+            {%- if not isHome %}
+            <li><a href="/">Главная страница</a></li>
+            {%- endif %}
+            <li><a href="{{ '#pain' if isHome else '/#pain' }}">С какими запросами работаю</a></li>
+            <li><a href="{{ '#solution' if isHome else '/#solution' }}">Суть метода и расстановок</a></li>
+            <li><a href="{{ '#calculator' if isHome else '/#calculator' }}">Калькулятор кода Души</a></li>
+            <li><a href="{{ '#case' if isHome else '/#case' }}">Кейсы трансформации</a></li>
+            <li><a href="{{ '#reviews' if isHome else '/#reviews' }}">Отзывы со скриншотами</a></li>
+            <li><a href="{{ '#formats' if isHome else '/#formats' }}">Стоимость и донейшн</a></li>
+            <li><a href="{{ '#faq' if isHome else '/#faq' }}">Ответы на вопросы</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Ключевые темы</div>
+          <ul class="footer-links">
+            {%- for item in collections.footerTopics %}
+            <li><a href="{{ item.url }}">{{ item.data.footerTitle }}</a></li>
+            {%- endfor %}
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Практика и условия</div>
+          <ul class="footer-links">
+            {%- for item in collections.footerPractice %}
+            <li><a href="{{ item.url }}">{{ item.data.footerTitle }}</a></li>
+            {%- endfor %}
+            <li><a href="/policy.html">Политика конфиденциальности</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>{{ site.footerCopyright }}</span>
+        <span>{{ site.footerDisclaimer }}</span>
+      </div>
+    </div>
+  </footer>
+
+  {%- if not is404 %}
+  <!-- Lightbox Modal for Review Screenshots -->
+  <div class="lightbox-overlay" id="lightbox-overlay" role="dialog" aria-modal="true" aria-label="Просмотр скриншота отзыва" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Закрыть изображение">×</button>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" width="1" height="1" class="lightbox-img" id="lightbox-img" fetchpriority="low">
+      <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+  </div>
+  {%- endif %}
+
+  <!-- Cookie Consent Banner (152-ФЗ / GDPR) -->
+  <div class="cookie-banner" id="cookie-banner" role="region" aria-label="Уведомление об использовании файлов cookie">
+    <p>
+      Мы используем файлы cookie, а также сервисы Яндекс.Метрика и Google Analytics для анализа работы сайта и улучшения качества материалов в соответствии с <a href="/policy.html">Политикой конфиденциальности</a>.
+    </p>
+    <div class="cookie-actions">
+      <button type="button" class="cookie-accept-btn" id="cookie-accept-btn">Принять</button>
+      <button type="button" class="cookie-decline-btn" id="cookie-decline-btn">Отказаться</button>
+    </div>
+  </div>
+
+  <script src="/app.js?v={{ site.assetVersion }}" defer></script>
+  {%- if hasCalculator %}
+  <script src="/calculator.js?v={{ site.assetVersion }}" defer></script>
+  {%- endif %}
+</body>
+</html>

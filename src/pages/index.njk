@@ -1,0 +1,497 @@
+{%- from "partials/icons.njk" import tgIcon, copyIcon, cardIcon -%}
+
+  <main id="main-content">
+    <!-- ─── 1. HERO SECTION ─── -->
+    <section class="hero" id="top">
+      <svg class="hero-geo-bg" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="300" cy="300" r="280" stroke="currentColor" stroke-width="1" stroke-dasharray="4 8"/>
+        <circle cx="300" cy="300" r="210" stroke="currentColor" stroke-width="1"/>
+        <circle cx="300" cy="300" r="140" stroke="currentColor" stroke-width="0.75"/>
+        <path d="M300 20 L300 580 M20 300 L580 300 M102 102 L498 498 M498 102 L102 498" stroke="currentColor" stroke-width="0.75" opacity="0.5"/>
+        <polygon points="300,90 350,250 510,300 350,350 300,510 250,350 90,300 250,250" stroke="currentColor" stroke-width="1" fill="none"/>
+      </svg>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="hero-eyebrow">
+              <span>{{ home.hero.eyebrow }}</span>
+            </div>
+
+            <h1 class="hero-h1">{{ home.hero.h1 | inlineMd | safe }}</h1>
+
+            <p class="hero-cta-line">{{ home.hero.subtitle | inlineMd | safe }}</p>
+
+            <div class="hero-btn-wrap">
+              <div class="hero-actions-row">
+                <a href="{{ home.hero.primaryCtaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-tg">
+                  {{ tgIcon(20, 20) }}
+                  <span>{{ home.hero.primaryCtaText }}</span>
+                </a>
+                <a href="#calculator" class="btn-ghost">
+                  <span>{{ home.hero.secondaryCtaText }}</span>
+                </a>
+              </div>
+              <div class="hero-proof-note">
+                <span class="hero-proof-dot" aria-hidden="true"></span>
+                <span>{{ home.hero.proofNote }}</span>
+              </div>
+              <div class="contact-backup-row">
+                <button type="button" class="btn-copy-tg" data-copy-tg="@{{ site.telegramHandle }}">
+                  {{ copyIcon() }}
+                  <span>{{ home.hero.copyBackupText }}</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-showcase reveal rd1">
+            <div class="hero-portrait-frame">
+              <div class="hero-portrait-img-wrap">
+                <img src="{{ home.hero.portraitImage }}" alt="{{ home.hero.portraitAlt }}" width="600" height="690" fetchpriority="high">
+              </div>
+              <div class="hero-floating-card">
+                <div class="hero-floating-info">
+                  <span class="hero-floating-role">{{ home.hero.floatingRole }}</span>
+                  <span class="hero-floating-name">{{ home.hero.floatingName }}</span>
+                </div>
+                <div class="hero-floating-stat">
+                  <strong>{{ home.hero.floatingStatValue }}</strong>
+                  <span>{{ home.hero.floatingStatLabel }}</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 2. PAIN SECTION ─── -->
+    <section class="pain-section" id="pain">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.pain.badge }}</div>
+            <h2 class="stitle">{{ home.pain.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.pain.description }}</p>
+        </div>
+
+        <div class="pain-grid">
+          {%- for card in home.pain.cards %}
+          <article class="pain-card reveal{{ ' rd1' if (loop.index0 % 2 == 1) else '' }}">
+            <div class="pain-card-top">
+              <div class="pain-icon" aria-hidden="true">
+                {{ cardIcon(card.icon) }}
+              </div>
+              <span class="pain-num">{{ card.num }}</span>
+            </div>
+            <div>
+              <h3>{{ card.title }}</h3>
+              <p>{{ card.text | inlineMd | safe }}</p>
+              <div class="mt-24"><a href="{{ card.linkUrl }}" class="format-price-link">{{ card.linkText }}</a></div>
+            </div>
+          </article>
+          {%- endfor %}
+        </div>
+
+        <div class="pain-bottom-showcase reveal">
+          <div class="pain-bottom-content">
+            <span class="pain-bottom-badge">{{ home.pain.showcaseBadge }}</span>
+            <p>{{ home.pain.showcaseText | inlineMd | safe }}</p>
+          </div>
+          <div class="editorial-art-frame">
+            <img src="{{ home.pain.showcaseImage }}" alt="{{ home.pain.showcaseImageAlt }}" loading="lazy" width="520" height="320">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 3. SOLUTION / METHOD SECTION ─── -->
+    <section class="solution-section" id="solution">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.solution.badge }}</div>
+            <h2 class="stitle">{{ home.solution.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.solution.description }}</p>
+        </div>
+
+        <div class="method-visual reveal">
+          {%- for mc in home.solution.methodCards %}
+          {%- if not loop.first %}
+          <div class="method-plus" aria-hidden="true">+</div>
+          {%- endif %}
+          <div class="method-card">
+            <div class="mc-icon" aria-hidden="true">
+              {{ cardIcon(mc.icon) }}
+            </div>
+            <h3>{{ mc.title }}</h3>
+            <p>{{ mc.text | inlineMd | safe }}</p>
+            <div class="mt-24"><a href="{{ mc.linkUrl }}" class="format-price-link">{{ mc.linkText }}</a></div>
+          </div>
+          {%- endfor %}
+        </div>
+
+        <div class="method-result reveal">
+          <div class="method-result-header">
+            <div>
+              <div class="badge">{{ home.solution.resultBadge }}</div>
+              <h3>{{ home.solution.resultTitle }}</h3>
+            </div>
+            <p>{{ home.solution.resultDescription }}</p>
+          </div>
+
+          <div class="method-steps">
+            {%- for step in home.solution.steps %}
+            <div class="mstep">
+              <span class="mstep-num">{{ step.num }}</span>
+              <p>{{ step.text | inlineMd | safe }}</p>
+            </div>
+            {%- endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 4. TAGLINE REVEAL SECTION ─── -->
+    <section class="tagline-reveal-section" aria-label="Ключевой принцип работы">
+      <div class="container">
+        <div class="tagline-reveal-wrap">
+          <div class="tagline-eyebrow">{{ home.tagline.eyebrow }}</div>
+          <p class="tagline-reveal-text" id="tagline-reveal">{{ home.tagline.text }}</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="sacred-divider" aria-hidden="true">☽ ✦ ☾</div>
+
+    <!-- ─── 5. INTERACTIVE KARMIC CODE CALCULATOR SECTION ─── -->
+    {% include "partials/home-calculator.njk" %}
+
+    <!-- ─── 6. CASE STUDY SECTION ─── -->
+    <section class="case-section" id="case">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.cases.badge }}</div>
+            <h2 class="stitle">{{ home.cases.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.cases.description }}</p>
+        </div>
+
+        <div class="case-tabs reveal" role="tablist" aria-label="Примеры кейсов по сферам запроса">
+          {%- for c in home.cases.items %}
+          <button type="button" class="case-tab-btn{{ ' active' if loop.first else '' }}" role="tab" aria-selected="{{ 'true' if loop.first else 'false' }}" tabindex="{{ '0' if loop.first else '-1' }}" aria-controls="{{ c.id }}" id="{{ c.id | replace('panel', 'tab') }}" data-case-target="{{ c.id }}">
+            <span class="case-tab-num">{{ c.tabNum }}</span>
+            <span>{{ c.tabTitle }}</span>
+          </button>
+          {%- endfor %}
+        </div>
+
+        <div class="case-wrap reveal">
+          {%- for c in home.cases.items %}
+          <div class="case-panel{{ ' active' if loop.first else '' }}" id="{{ c.id }}" role="tabpanel" aria-labelledby="{{ c.id | replace('panel', 'tab') }}">
+            <div class="case-header">
+              <div class="case-label">{{ c.label }}</div>
+              <p>{{ c.subtitle }}</p>
+            </div>
+
+            <div class="case-body">
+              <div class="case-col">
+                <span class="case-tag">{{ c.pointATag }}</span>
+                <h3>{{ c.pointATitle }}</h3>
+                <p>{{ c.pointAText }}</p>
+              </div>
+
+              <div class="case-col">
+                <span class="case-tag">{{ c.pointBTag }}</span>
+                <h3>{{ c.pointBTitle }}</h3>
+                <p>{{ c.pointB | renderHighlight | safe }}</p>
+              </div>
+            </div>
+
+            <div class="case-footer">
+              <h3><span class="ci" aria-hidden="true">✓</span> {{ c.resultTitle }}</h3>
+              <p>{{ c.resultText }}</p>
+              <blockquote class="case-quote">
+                {{ c.quote | inlineMd | safe }}
+              </blockquote>
+            </div>
+          </div>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 7. REVIEWS SECTION ─── -->
+    <section class="reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.reviewsSection.badge }}</div>
+            <h2 class="stitle">{{ home.reviewsSection.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.reviewsSection.description | inlineMd | safe }}</p>
+        </div>
+
+        <div class="tg-reviews-grid">
+          {%- for rev in home.reviewsSection.items %}
+          {%- set isExtra = loop.index > 4 %}
+          <article class="tg-review-card reveal{{ ' rd1' if (loop.index0 % 2 == 1) else '' }}{{ ' is-collapsed-more' if isExtra else '' }}"{% if isExtra %} data-review-extra="true"{% endif %}>
+            {%- if rev.hasBodyWrap %}<div class="tg-review-body">{% endif %}
+            <div class="tg-review-meta">
+              <span class="tg-review-author">{{ rev.author }}</span>
+              <span class="tg-review-tag">{{ rev.tag }}</span>
+            </div>
+            <p class="tg-review-summary">{{ rev.summary }}</p>
+            {%- if rev.hasBodyWrap %}</div>{% endif %}
+            <img src="{{ rev.image }}" alt="{{ rev.alt }}" loading="lazy" width="{{ rev.width or 600 }}" height="{{ rev.height or 450 }}">
+          </article>
+          {%- endfor %}
+        </div>
+
+        {%- set extraReviews = home.reviewsSection.items.length - 4 %}
+        <div class="section-more-wrap">
+          {%- if extraReviews > 0 %}
+          <button type="button" class="btn-ghost" id="toggle-more-reviews" aria-expanded="false">
+            <span>Показать ещё {{ extraReviews }} скриншота отзывов ↓</span>
+          </button>
+          {%- endif %}
+          <a href="/otzyvy-khroniki-akashi.html" class="btn-ghost">
+            <span>{{ home.reviewsSection.allReviewsBtnText }}</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 8. ABOUT SECTION ─── -->
+    <section class="about-section" id="about">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.about.badge }}</div>
+            <h2 class="stitle">{{ home.about.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.about.description }}</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text reveal">
+            {%- for p in home.about.paragraphs %}
+              {%- if loop.index == 3 %}
+            <div class="about-quote">
+              <p>{{ home.about.quote }}</p>
+            </div>
+              {%- endif %}
+            <p>{{ p | inlineMd | safe }}</p>
+            {%- endfor %}
+          </div>
+
+          <div class="reveal rd1">
+            <div class="about-stats">
+              {%- for st in home.about.stats %}
+              <div class="stat-card">
+                <div class="stat-num">{{ st.num }}</div>
+                <div class="stat-label">{{ st.label }}</div>
+              </div>
+              {%- endfor %}
+            </div>
+
+            <div class="editorial-art-frame mt-md">
+              <img src="{{ home.about.image }}" alt="{{ home.about.imageAlt }}" loading="lazy" width="520" height="280">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 8B. 3-STEP INTERACTIVE DIAGNOSTIC QUIZ SECTION ─── -->
+    {% include "partials/home-quiz.njk" %}
+
+    <!-- ─── 9. FORMATS & PRICING SECTION ─── -->
+    <section class="formats-section" id="formats">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.formats.badge }}</div>
+            <h2 class="stitle">{{ home.formats.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.formats.description | inlineMd | safe }}</p>
+        </div>
+
+        <div class="formats-grid">
+          {%- for card in home.formats.cards %}
+          <article class="format-card{{ ' featured' if card.featured else '' }} reveal{{ ' rd' + loop.index0 if loop.index0 > 0 else '' }}">
+            <span class="format-cat">{{ card.category }}</span>
+            <h3>{{ card.title }}</h3>
+            <p>{{ card.description }}</p>
+            <div class="format-price">
+              <span>{{ card.price }}</span>
+              <a href="{{ card.ctaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="format-price-link">{{ card.ctaText }}</a>
+            </div>
+          </article>
+          {%- endfor %}
+        </div>
+
+        <div class="format-note reveal">
+          <p>{{ home.formats.note | inlineMd | safe }}</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 10. FAQ SECTION ─── -->
+    <section class="faq-section" id="faq">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-sidebar reveal">
+            <div class="badge">{{ home.faq.badge }}</div>
+            <h2 class="stitle">{{ home.faq.title }}</h2>
+            <p class="faq-sidebar-desc">{{ home.faq.description }}</p>
+            <a href="{{ '' | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-ghost">
+              <span>{{ home.faq.ctaText }}</span>
+            </a>
+          </div>
+
+          <div class="faq-list reveal rd1" id="faq-list">
+            {%- for item in home.faq.items %}
+            <div class="faq-item{{ ' open' if loop.first else '' }}">
+              <button type="button" class="faq-trigger" aria-expanded="{{ 'true' if loop.first else 'false' }}">
+                <span>{{ item.question }}</span>
+                <span class="faq-icon" aria-hidden="true">+</span>
+              </button>
+              <div class="faq-body">
+                <div class="faq-body-inner">{{ item.answer | inlineMd | safe }}</div>
+              </div>
+            </div>
+            {%- endfor %}
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 11. ARTICLES / KNOWLEDGE BASE ─── -->
+    {%- set kbItems = collections.knowledgeBase -%}
+    {%- set totalKb = kbItems.length -%}
+    {%- set extraKb = totalKb - 6 -%}
+    {%- set mod10 = totalKb % 10 -%}
+    {%- set mod100 = totalKb % 100 -%}
+    {%- if mod10 == 1 and mod100 != 11 -%}
+      {%- set artWord = 'статью' -%}
+    {%- elif mod10 >= 2 and mod10 <= 4 and (mod100 < 12 or mod100 > 14) -%}
+      {%- set artWord = 'статьи' -%}
+    {%- else -%}
+      {%- set artWord = 'статей' -%}
+    {%- endif -%}
+    <section class="articles-section" id="articles">
+      <div class="container">
+        <div class="section-head-split reveal">
+          <div>
+            <div class="badge">{{ home.articlesSection.badge }}</div>
+            <h2 class="stitle">{{ home.articlesSection.title }}</h2>
+          </div>
+          <p class="section-head-desc">{{ home.articlesSection.description }}</p>
+        </div>
+
+        <div class="articles-filter-bar reveal" role="group" aria-label="Фильтр статей базы знаний по темам">
+          <button type="button" class="art-filter-btn active" aria-pressed="true" data-art-filter="all">
+            <span>Все материалы</span>
+            <span class="art-filter-count">{{ totalKb }}</span>
+          </button>
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="basics">
+            <span>Основы и метод</span>
+            <span class="art-filter-count">{{ kbItems | countByCategory('basics') }}</span>
+          </button>
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="money-purpose">
+            <span>Деньги и предназначение</span>
+            <span class="art-filter-count">{{ kbItems | countByCategory('money-purpose') }}</span>
+          </button>
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="love-ancestry">
+            <span>Отношения, Род и карма</span>
+            <span class="art-filter-count">{{ kbItems | countByCategory('love-ancestry') }}</span>
+          </button>
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="practice">
+            <span>Практика и подготовка</span>
+            <span class="art-filter-count">{{ kbItems | countByCategory('practice') }}</span>
+          </button>
+          <button type="button" class="art-filter-btn" aria-pressed="false" data-art-filter="reviews-pricing">
+            <span>Отзывы и стоимость</span>
+            <span class="art-filter-count">{{ kbItems | countByCategory('reviews-pricing') }}</span>
+          </button>
+        </div>
+
+        <div class="articles-grid" id="articles-grid">
+          {%- for item in kbItems %}
+          {%- set rdMod = loop.index0 % 3 %}
+          <a href="{{ item.url }}" class="art-card reveal{{ ' rd' + rdMod if rdMod > 0 else '' }}{{ ' is-collapsed-more' if loop.index > 6 else '' }}" data-cat="{{ item.data.category or 'basics' }}">
+            <div class="art-icon" aria-hidden="true">
+              {{ cardIcon(item.data.cardIcon or 'file') }}
+            </div>
+            <h3>{{ item.data.cardTitle or item.data.seoTitle }}</h3>
+            <p>{{ item.data.cardDescription or item.data.seoDescription }}</p>
+            <span class="art-arrow">{{ item.data.cardCta or 'Читать статью →' }}</span>
+          </a>
+          {%- endfor %}
+        </div>
+
+        {%- if extraKb > 0 %}
+        <div class="section-more-wrap" id="articles-more-wrap">
+          <button type="button" class="btn-ghost" id="toggle-more-articles" aria-expanded="false">
+            <span>Показать все {{ totalKb }} {{ artWord }} базы знаний (+{{ extraKb }}) ↓</span>
+          </button>
+        </div>
+        {%- endif %}
+      </div>
+    </section>
+
+    <div class="sacred-divider" aria-hidden="true">☽ ✦ ☾</div>
+
+    <!-- ─── 12. FINAL CTA SECTION ─── -->
+    <section class="cta-section" id="contact">
+      <div class="container">
+        <div class="cta-card reveal">
+          <div class="cta-inner">
+            <div class="badge">{{ home.finalCta.badge }}</div>
+            <h2 class="cta-title">{{ home.finalCta.title | inlineMd | safe }}</h2>
+            <p class="cta-sub">{{ home.finalCta.subtitle | inlineMd | safe }}</p>
+
+            <div class="cta-features">
+              {%- for feat in home.finalCta.features %}
+              <div class="cta-feat"><span>✓</span> {{ feat }}</div>
+              {%- endfor %}
+            </div>
+
+            <a href="{{ home.finalCta.buttonPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-tg">
+              {{ tgIcon(20, 20) }}
+              <span>{{ home.finalCta.buttonText }}</span>
+            </a>
+            <div class="contact-backup-row">
+              <button type="button" class="btn-copy-tg" data-copy-tg="@{{ site.telegramHandle }}">
+                {{ copyIcon() }}
+                <span>{{ home.finalCta.backupText }}</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── 13. EDITORIAL METHODOLOGY SUMMARY (SEO Block) ─── -->
+    <section class="seo-block" aria-label="Справочная информация о методе">
+      <div class="seo-block-inner">
+        <h2>{{ home.seoBlock.title }}</h2>
+        <div>
+          {%- for p in home.seoBlock.paragraphs %}
+          <p>{{ p | inlineMd | safe }}</p>
+          {%- endfor %}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Mobile Sticky CTA -->
+  <a href="{{ home.hero.primaryCtaPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="mobile-sticky-cta" aria-label="Написать проводнику в Telegram">
+    {{ tgIcon(20, 20) }}
+    <span>{{ site.mobileStickyCtaText }}</span>
+  </a>

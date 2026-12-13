@@ -1,0 +1,1246 @@
+media:
+  input: src/public
+  output: /
+  extensions:
+    - webp
+    - jpg
+    - jpeg
+    - png
+    - gif
+    - svg
+
+content:
+  - name: articles
+    label: Статті бази знань
+    type: collection
+    path: src/articles
+    filename: "{fields.slug}.md"
+    view:
+      fields:
+        - cardTitle
+        - category
+        - dateModified
+      primary: cardTitle
+      sort:
+        - cardOrder
+        - dateModified
+    fields:
+      - name: slug
+        label: URL-адреса файлу (slug латиницею, без .html)
+        type: string
+        required: true
+        description: Наприклад dengi-bloki — сайт створить /dengi-bloki.html
+      - name: seoTitle
+        label: SEO-заголовок (<title>)
+        type: string
+        required: true
+      - name: seoDescription
+        label: SEO-опис (meta description)
+        type: text
+        required: true
+      - name: breadcrumbTitle
+        label: Назва у хлібних крихтах
+        type: string
+        required: true
+      - name: eyebrow
+        label: Надзаголовок (eyebrow)
+        type: string
+      - name: h1
+        label: Головний заголовок (H1, курсив через *слово*)
+        type: string
+        required: true
+      - name: datePublished
+        label: Дата публікації (YYYY-MM-DD)
+        type: string
+      - name: dateModified
+        label: Дата оновлення (YYYY-MM-DD)
+        type: string
+      - name: dateLabel
+        label: Текст дати (наприклад, декабрь 2026)
+        type: string
+      - name: readingTime
+        label: Час читання (наприклад, ~6 мин)
+        type: string
+      - name: geoSummary
+        label: Краткий ответ (блок на початку статті)
+        type: text
+      - name: intro
+        label: Вступний абзац
+        type: text
+      - name: body
+        label: Основний текст статті
+        type: rich-text
+        options:
+          format: markdown
+      - name: faqHeading
+        label: Заголовок блоку FAQ
+        type: string
+      - name: faq
+        label: Часті питання (FAQ)
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Питання
+            type: string
+            required: true
+          - name: answer
+            label: Відповідь
+            type: text
+            required: true
+      - name: ctaHeading
+        label: Заголовок фінального CTA-блоку
+        type: string
+      - name: ctaText
+        label: Текст фінального CTA-блоку
+        type: text
+      - name: ctaButtonText
+        label: Текст кнопки в Telegram
+        type: string
+      - name: tgPrefill
+        label: Попередньо заповнений текст у Telegram
+        type: string
+      - name: shareText
+        label: Текст для кнопки «Поділитися в Telegram»
+        type: string
+      - name: authorBioLinkText
+        label: Текст посилання в блоці «Про автора»
+        type: string
+      - name: relatedHeading
+        label: Заголовок блоку «Читайте також»
+        type: string
+      - name: related
+        label: Посилання «Читайте також»
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: URL (наприклад, /dengi-bloki.html)
+            type: string
+            required: true
+          - name: title
+            label: Текст посилання
+            type: string
+            required: true
+      - name: category
+        label: Рубрика на головній
+        type: select
+        options:
+          values:
+            - value: basics
+              label: Основы и метод
+            - value: money-purpose
+              label: Деньги и предназначение
+            - value: love-ancestry
+              label: Отношения, Род и карма
+            - value: practice
+              label: Практика и подготовка
+            - value: reviews-pricing
+              label: Отзывы и стоимость
+      - name: cardTitle
+        label: Заголовок картки на головній
+        type: string
+      - name: cardDescription
+        label: Опис картки на головній
+        type: text
+      - name: cardCta
+        label: Текст стрілки на картці (наприклад, Читать статью →)
+        type: string
+      - name: cardIcon
+        label: Іконка картки
+        type: select
+        options:
+          values:
+            - file
+            - star
+            - book
+            - calculator
+            - help
+            - search
+            - compass
+            - money
+            - heart
+            - clock
+            - history
+            - shield
+            - shield-check
+            - network
+            - monitor
+            - sun
+            - user
+            - check-square
+            - activity
+            - book-open
+            - message
+      - name: cardOrder
+        label: Порядок сортування на головній
+        type: number
+      - name: footerGroup
+        label: Колонка в підвалі сайту
+        type: select
+        options:
+          values:
+            - value: topics
+              label: Ключевые темы
+            - value: practice
+              label: Практика и условия
+            - value: none
+              label: Не показувати в підвалі
+      - name: footerTitle
+        label: Назва посилання в підвалі
+        type: string
+      - name: footerOrder
+        label: Порядок у підвалі
+        type: number
+      - name: sitemapPriority
+        label: Пріоритет у sitemap.xml (0.1–1.0)
+        type: number
+      - name: sitemapChangefreq
+        label: Частота оновлення (sitemap.xml)
+        type: select
+        options:
+          values:
+            - weekly
+            - monthly
+            - yearly
+      - name: prayers
+        label: Блоки молитов (якщо використовується [PRAYERS])
+        type: object
+        list: true
+        fields:
+          - name: id
+            label: HTML ID блоку
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: note
+            label: Примітка
+            type: text
+          - name: textId
+            label: HTML ID тексту для копіювання
+            type: string
+          - name: text
+            label: Текст молитви
+            type: text
+          - name: buttonLabel
+            label: Текст кнопки копіювання
+            type: string
+      - name: reviewScreenshots
+        label: Скріншоти відгуків (якщо використовується [SCREENSHOTS])
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Зображення
+            type: image
+          - name: alt
+            label: Alt-опис
+            type: string
+          - name: width
+            label: Ширина (px)
+            type: number
+          - name: height
+            label: Висота (px)
+            type: number
+      - name: callouts
+        label: Вставки-заклики (якщо використовується [CALLOUT:1])
+        type: object
+        list: true
+        fields:
+          - name: eyebrow
+            label: Мітка
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: text
+            label: Текст
+            type: text
+          - name: linkUrl
+            label: URL посилання
+            type: string
+          - name: linkText
+            label: Текст посилання
+            type: string
+
+  - name: home
+    label: Головна сторінка
+    type: file
+    path: src/_data/home.json
+    format: json
+    fields:
+      - name: seo
+        label: SEO та мета-теги
+        type: object
+        fields:
+          - name: title
+            label: Title
+            type: string
+          - name: description
+            label: Description
+            type: text
+          - name: keywords
+            label: Keywords
+            type: text
+          - name: serviceName
+            label: Назва послуги (Schema.org)
+            type: string
+          - name: serviceDescription
+            label: Опис послуги (Schema.org)
+            type: text
+      - name: hero
+        label: Перший екран (Hero)
+        type: object
+        fields:
+          - name: eyebrow
+            label: Надзаголовок
+            type: string
+          - name: h1
+            label: Головний заголовок (H1)
+            type: string
+          - name: subtitle
+            label: Підзаголовок
+            type: text
+          - name: primaryCtaText
+            label: Текст головної кнопки
+            type: string
+          - name: primaryCtaPrefill
+            label: Повідомлення в Telegram
+            type: string
+          - name: secondaryCtaText
+            label: Текст другої кнопки
+            type: string
+          - name: proofNote
+            label: Примітка під кнопками
+            type: string
+          - name: copyBackupText
+            label: Текст кнопки копіювання ніку
+            type: string
+          - name: portraitImage
+            label: Портрет
+            type: image
+          - name: portraitAlt
+            label: Alt портрета
+            type: string
+          - name: floatingRole
+            label: Роль на плашці
+            type: string
+          - name: floatingName
+            label: Ім'я на плашці
+            type: string
+          - name: floatingStatValue
+            label: Рейтинг на плашці
+            type: string
+          - name: floatingStatLabel
+            label: Підпис рейтингу
+            type: string
+      - name: pain
+        label: Блок «Запросы»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: cards
+            label: Картки запитів
+            type: object
+            list: true
+            fields:
+              - name: icon
+                label: Іконка
+                type: string
+              - name: num
+                label: Номер та категорія
+                type: string
+              - name: title
+                label: Заголовок
+                type: string
+              - name: text
+                label: Текст
+                type: text
+              - name: linkText
+                label: Текст посилання
+                type: string
+              - name: linkUrl
+                label: URL посилання
+                type: string
+          - name: showcaseBadge
+            label: Бейдж під картками
+            type: string
+          - name: showcaseText
+            label: Текст під картками
+            type: text
+          - name: showcaseImage
+            label: Зображення
+            type: image
+          - name: showcaseImageAlt
+            label: Alt зображення
+            type: string
+      - name: solution
+        label: Блок «О методе»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: methodCards
+            label: Картки методів
+            type: object
+            list: true
+            fields:
+              - name: icon
+                label: Іконка
+                type: string
+              - name: title
+                label: Заголовок
+                type: string
+              - name: text
+                label: Опис
+                type: text
+              - name: linkText
+                label: Текст посилання
+                type: string
+              - name: linkUrl
+                label: URL посилання
+                type: string
+          - name: resultBadge
+            label: Бейдж результату
+            type: string
+          - name: resultTitle
+            label: Заголовок кроків
+            type: string
+          - name: resultDescription
+            label: Опис кроків
+            type: text
+          - name: steps
+            label: Кроки роботи
+            type: object
+            list: true
+            fields:
+              - name: num
+                label: Номер кроку
+                type: string
+              - name: text
+                label: Опис
+                type: text
+      - name: tagline
+        label: Темний слоган-блок
+        type: object
+        fields:
+          - name: eyebrow
+            label: Надзаголовок
+            type: string
+          - name: text
+            label: Текст слогану
+            type: text
+      - name: calculatorSection
+        label: Заголовок калькулятора коду Душі
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: submitText
+            label: Текст кнопки розрахунку
+            type: string
+          - name: ctaText
+            label: Текст кнопки результату
+            type: string
+          - name: quizLinkText
+            label: Текст переходу до тесту
+            type: string
+      - name: cases
+        label: Блок «Кейсы»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: items
+            label: Вкладки кейсів
+            type: object
+            list: true
+            fields:
+              - name: id
+                label: HTML ID панелі
+                type: string
+              - name: tabNum
+                label: Номер вкладки
+                type: string
+              - name: tabTitle
+                label: Назва вкладки
+                type: string
+              - name: label
+                label: Лейбл кейсу
+                type: string
+              - name: subtitle
+                label: Опис клієнта
+                type: text
+              - name: pointATag
+                label: Мітка Точки А
+                type: string
+              - name: pointATitle
+                label: Заголовок Точки А
+                type: string
+              - name: pointAText
+                label: Текст Точки А
+                type: text
+              - name: pointBTag
+                label: Мітка Хронік
+                type: string
+              - name: pointBTitle
+                label: Заголовок Хронік
+                type: string
+              - name: pointB
+                label: Текст Хронік (виділення через **текст**)
+                type: text
+              - name: resultTitle
+                label: Заголовок Точки Б
+                type: string
+              - name: resultText
+                label: Текст результату
+                type: text
+              - name: quote
+                label: Цитата клієнта
+                type: text
+      - name: reviewsSection
+        label: Блок «Отзывы» (скріншоти Telegram)
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: items
+            label: Скріншоти відгуків
+            type: object
+            list: true
+            fields:
+              - name: author
+                label: Автор / тема
+                type: string
+              - name: tag
+                label: Мітка
+                type: string
+              - name: summary
+                label: Цитата
+                type: text
+              - name: image
+                label: Скріншот
+                type: image
+              - name: alt
+                label: Alt-опис
+                type: string
+              - name: width
+                label: Ширина (px)
+                type: number
+              - name: height
+                label: Висота (px)
+                type: number
+              - name: hasBodyWrap
+                label: Обгортка тексту (для сумісності верстки)
+                type: boolean
+          - name: allReviewsBtnText
+            label: Текст кнопки «Все отзывы»
+            type: string
+      - name: about
+        label: Блок «О проводнике»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: paragraphs
+            label: Абзаци тексту
+            type: text
+            list: true
+          - name: quote
+            label: Цитата
+            type: text
+          - name: stats
+            label: Картки цифр
+            type: object
+            list: true
+            fields:
+              - name: num
+                label: Значення
+                type: string
+              - name: label
+                label: Підпис
+                type: string
+          - name: image
+            label: Фото / ілюстрація
+            type: image
+          - name: imageAlt
+            label: Alt фото
+            type: string
+      - name: quizSection
+        label: Заголовок тесту з 3 кроків
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+      - name: formats
+        label: Блок «Форматы и стоимость»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: cards
+            label: Картки форматів
+            type: object
+            list: true
+            fields:
+              - name: featured
+                label: Виділена темна картка
+                type: boolean
+              - name: category
+                label: Мітка тривалості
+                type: string
+              - name: title
+                label: Назва
+                type: string
+              - name: description
+                label: Опис
+                type: text
+              - name: price
+                label: Ціна
+                type: string
+              - name: ctaText
+                label: Текст кнопки
+                type: string
+              - name: ctaPrefill
+                label: Повідомлення в Telegram
+                type: string
+          - name: note
+            label: Пояснення про донейшн
+            type: text
+      - name: faq
+        label: Блок «Частые вопросы»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: ctaText
+            label: Текст кнопки
+            type: string
+          - name: items
+            label: Питання та відповіді
+            type: object
+            list: true
+            fields:
+              - name: question
+                label: Питання
+                type: string
+              - name: answer
+                label: Відповідь
+                type: text
+      - name: articlesSection
+        label: Заголовок секції «База знаний»
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: description
+            label: Опис
+            type: text
+      - name: finalCta
+        label: Фінальний CTA-блок
+        type: object
+        fields:
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Заголовок
+            type: string
+          - name: subtitle
+            label: Підзаголовок
+            type: text
+          - name: features
+            label: Переваги (галочки)
+            type: string
+            list: true
+          - name: buttonText
+            label: Текст кнопки
+            type: string
+          - name: buttonPrefill
+            label: Повідомлення в Telegram
+            type: string
+          - name: backupText
+            label: Резервна кнопка копіювання
+            type: string
+      - name: seoBlock
+        label: Нижній SEO-текст
+        type: object
+        fields:
+          - name: title
+            label: Заголовок
+            type: string
+          - name: paragraphs
+            label: Абзаци
+            type: text
+            list: true
+
+  - name: reviews
+    label: Сторінка «Отзывы»
+    type: file
+    path: src/_data/reviewsPage.json
+    format: json
+    fields:
+      - name: seoTitle
+        label: SEO-заголовок
+        type: string
+      - name: seoDescription
+        label: SEO-опис
+        type: text
+      - name: breadcrumbTitle
+        label: Хлібні крихти
+        type: string
+      - name: eyebrow
+        label: Надзаголовок
+        type: string
+      - name: h1
+        label: Заголовок H1
+        type: string
+      - name: dateModified
+        label: Дата оновлення
+        type: string
+      - name: dateLabel
+        label: Текст дати
+        type: string
+      - name: readingTime
+        label: Час читання
+        type: string
+      - name: geoSummary
+        label: Краткий ответ
+        type: text
+      - name: intro
+        label: Вступ
+        type: text
+      - name: reviewsSectionTitle
+        label: Заголовок секції відгуків
+        type: string
+      - name: reviewsSectionIntro
+        label: Опис секції відгуків
+        type: text
+      - name: mainReviews
+        label: Основні текстові відгуки
+        type: object
+        list: true
+        fields:
+          - name: quote
+            label: Текст відгуку
+            type: text
+          - name: name
+            label: Ім'я
+            type: string
+          - name: topic
+            label: Тема
+            type: string
+      - name: cleaningSectionTitle
+        label: Заголовок про чистку
+        type: string
+      - name: cleaningSectionIntro
+        label: Опис про чистку
+        type: text
+      - name: cleaningBullets
+        label: Пункти списку
+        type: text
+        list: true
+      - name: cleaningReviews
+        label: Відгуки про чистку
+        type: object
+        list: true
+        fields:
+          - name: quote
+            label: Текст відгуку
+            type: text
+          - name: name
+            label: Ім'я
+            type: string
+          - name: topic
+            label: Тема
+            type: string
+      - name: screenshotsTitle
+        label: Заголовок скріншотів
+        type: string
+      - name: screenshotsIntro
+        label: Опис скріншотів
+        type: text
+      - name: screenshots
+        label: Скріншоти з Telegram
+        type: object
+        list: true
+        fields:
+          - name: image
+            label: Зображення
+            type: image
+          - name: alt
+            label: Alt-опис
+            type: string
+          - name: width
+            label: Ширина
+            type: number
+          - name: height
+            label: Висота
+            type: number
+      - name: highlightQuote
+        label: Виділена цитата
+        type: text
+      - name: notedTitle
+        label: Заголовок «Что чаще отмечают»
+        type: string
+      - name: notedParagraphs
+        label: Абзаци
+        type: text
+        list: true
+      - name: forWhomTitle
+        label: Заголовок «Для кого сработает»
+        type: string
+      - name: forWhomParagraphs
+        label: Абзаци
+        type: text
+        list: true
+      - name: faqHeading
+        label: Заголовок FAQ
+        type: string
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Питання
+            type: string
+          - name: answer
+            label: Відповідь
+            type: text
+      - name: ctaHeading
+        label: Заголовок CTA
+        type: string
+      - name: ctaText
+        label: Текст CTA
+        type: text
+      - name: ctaButtonText
+        label: Текст кнопки
+        type: string
+      - name: tgPrefill
+        label: Текст у Telegram
+        type: string
+      - name: related
+        label: Посилання «Читайте також»
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: URL
+            type: string
+          - name: title
+            label: Текст
+            type: string
+
+  - name: pricing
+    label: Сторінка «Стоимость»
+    type: file
+    path: src/_data/pricingPage.json
+    format: json
+    fields:
+      - name: seoTitle
+        label: SEO-заголовок
+        type: string
+      - name: seoDescription
+        label: SEO-опис
+        type: text
+      - name: breadcrumbTitle
+        label: Хлібні крихти
+        type: string
+      - name: eyebrow
+        label: Надзаголовок
+        type: string
+      - name: h1
+        label: Заголовок H1
+        type: string
+      - name: dateModified
+        label: Дата оновлення
+        type: string
+      - name: dateLabel
+        label: Текст дати
+        type: string
+      - name: readingTime
+        label: Час читання
+        type: string
+      - name: geoSummary
+        label: Краткий ответ
+        type: text
+      - name: intro
+        label: Вступ
+        type: text
+      - name: formatsTitle
+        label: Заголовок форматів
+        type: string
+      - name: cards
+        label: Тарифи / Формати
+        type: object
+        list: true
+        fields:
+          - name: featured
+            label: Виділена картка
+            type: boolean
+          - name: badge
+            label: Бейдж
+            type: string
+          - name: title
+            label: Назва
+            type: string
+          - name: priceValue
+            label: Ціна
+            type: string
+          - name: priceUnit
+            label: Умова
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: features
+            label: Пункти списку
+            type: string
+            list: true
+          - name: ctaText
+            label: Текст кнопки
+            type: string
+          - name: ctaPrefill
+            label: Текст у Telegram
+            type: string
+      - name: includedTitle
+        label: Заголовок «Что входит»
+        type: string
+      - name: includedItems
+        label: Пункти
+        type: text
+        list: true
+      - name: comparisonTitle
+        label: Заголовок таблиці
+        type: string
+      - name: comparisonIntro
+        label: Опис таблиці
+        type: text
+      - name: philosophyTitle
+        label: Заголовок філософії донейшн
+        type: string
+      - name: philosophyParagraphs
+        label: Абзаци філософії
+        type: text
+        list: true
+      - name: tributeBadge
+        label: Бейдж Tribute
+        type: string
+      - name: tributeTitle
+        label: Заголовок Tribute
+        type: string
+      - name: tributeIntro
+        label: Опис Tribute
+        type: text
+      - name: tributeItems
+        label: Пункти Tribute
+        type: text
+        list: true
+      - name: faqHeading
+        label: Заголовок FAQ
+        type: string
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Питання
+            type: string
+          - name: answer
+            label: Відповідь
+            type: text
+      - name: ctaHeading
+        label: Заголовок CTA
+        type: string
+      - name: ctaText
+        label: Текст CTA
+        type: text
+      - name: ctaButtonText
+        label: Текст кнопки
+        type: string
+      - name: tgPrefill
+        label: Текст у Telegram
+        type: string
+
+  - name: calculator
+    label: Сторінка «Онлайн-расчёт»
+    type: file
+    path: src/_data/calculatorPage.json
+    format: json
+    fields:
+      - name: seoTitle
+        label: SEO-заголовок
+        type: string
+      - name: seoDescription
+        label: SEO-опис
+        type: text
+      - name: breadcrumbTitle
+        label: Хлібні крихти
+        type: string
+      - name: eyebrow
+        label: Надзаголовок
+        type: string
+      - name: h1
+        label: Заголовок H1
+        type: string
+      - name: dateModified
+        label: Дата оновлення
+        type: string
+      - name: dateLabel
+        label: Текст дати
+        type: string
+      - name: readingTime
+        label: Час читання
+        type: string
+      - name: geoSummary
+        label: Краткий ответ
+        type: text
+      - name: intro
+        label: Вступ
+        type: text
+      - name: topTitle
+        label: Заголовок над калькулятором
+        type: string
+      - name: topDefinition
+        label: Визначення над калькулятором
+        type: text
+      - name: bodyMarkdown
+        label: Основний текст нижче калькулятора (Markdown)
+        type: text
+      - name: faqHeading
+        label: Заголовок FAQ
+        type: string
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - name: question
+            label: Питання
+            type: string
+          - name: answer
+            label: Відповідь
+            type: text
+      - name: ctaHeading
+        label: Заголовок CTA
+        type: string
+      - name: ctaText
+        label: Текст CTA
+        type: text
+      - name: ctaButtonText
+        label: Текст кнопки
+        type: string
+      - name: tgPrefill
+        label: Текст у Telegram
+        type: string
+
+  - name: policy
+    label: Політика конфіденційності
+    type: file
+    path: src/pages/policy.md
+    fields:
+      - name: seoTitle
+        label: SEO-заголовок
+        type: string
+      - name: seoDescription
+        label: SEO-опис
+        type: text
+      - name: breadcrumbTitle
+        label: Хлібні крихти
+        type: string
+      - name: eyebrow
+        label: Надзаголовок
+        type: string
+      - name: h1
+        label: Заголовок H1
+        type: string
+      - name: body
+        label: Текст політики
+        type: rich-text
+        options:
+          format: markdown
+
+  - name: notfound
+    label: Сторінка 404
+    type: file
+    path: src/_data/notFoundPage.json
+    format: json
+    fields:
+      - name: seoTitle
+        label: SEO-заголовок
+        type: string
+      - name: seoDescription
+        label: SEO-опис
+        type: text
+      - name: badge
+        label: Бейдж
+        type: string
+      - name: code
+        label: Код
+        type: string
+      - name: title
+        label: Заголовок
+        type: string
+      - name: lead
+        label: Підзаголовок
+        type: text
+      - name: links
+        label: Картки швидкого переходу
+        type: object
+        list: true
+        fields:
+          - name: icon
+            label: Іконка
+            type: string
+          - name: url
+            label: URL
+            type: string
+          - name: title
+            label: Назва
+            type: string
+          - name: description
+            label: Опис
+            type: text
+          - name: cta
+            label: Текст стрілки
+            type: string
+      - name: popularTitle
+        label: Заголовок популярних статей
+        type: string
+      - name: popularLinks
+        label: Популярні статті
+        type: object
+        list: true
+        fields:
+          - name: url
+            label: URL
+            type: string
+          - name: label
+            label: Назва
+            type: string
+
+  - name: site
+    label: Глобальні налаштування сайту
+    type: file
+    path: src/_data/site.json
+    format: json
+    fields:
+      - name: brandName
+        label: Назва сайту
+        type: string
+      - name: siteUrl
+        label: Канонічний URL сайту
+        type: string
+      - name: telegramHandle
+        label: Нікнейм у Telegram (без @)
+        type: string
+      - name: authorName
+        label: Ім'я автора
+        type: string
+      - name: authorMeta
+        label: Мета-автор
+        type: string
+      - name: authorJobTitle
+        label: Посада / спеціалізація
+        type: string
+      - name: authorBioText
+        label: Підпис про автора у статтях
+        type: text
+      - name: navCtaText
+        label: Текст кнопки в шапці
+        type: string
+      - name: navCtaPrefill
+        label: Стандартне повідомлення в Telegram
+        type: string
+      - name: footerDescription
+        label: Опис у підвалі
+        type: text
+      - name: footerCopyright
+        label: Копірайт у підвалі
+        type: string
+      - name: footerDisclaimer
+        label: Дисклеймер у підвалі
+        type: text
+      - name: yandexMetrikaId
+        label: ID Яндекс.Метрики
+        type: string
+      - name: gaMeasurementId
+        label: ID Google Analytics
+        type: string
+      - name: assetVersion
+        label: Версія кешу стилів/скриптів
+        type: string
+      - name: ogImage
+        label: Зображення для соцмереж (OG)
+        type: image

@@ -1,0 +1,214 @@
+<!-- DATE OF BIRTH KARMIC CALCULATOR -->
+      <section class="calc-dob-card" id="dob-calculator">
+        <div class="quiz-badge">✦ Онлайн-расчёт по дате рождения бесплатно</div>
+        <h2 class="quiz-step-title">Рассчитать кармический код души онлайн по дате рождения</h2>
+        <p class="quiz-step-sub">Введите дату своего рождения, чтобы бесплатно рассчитать стартовую кармическую вибрацию и архетип Души перед исследованием Хроник:</p>
+
+        <form class="calc-form" id="dob-calc-form" novalidate>
+          <div class="calc-field">
+            <label for="dob-day">День рождения</label>
+            <input type="number" id="dob-day" name="dob_day" inputmode="numeric" aria-describedby="dob-error" class="calc-input" placeholder="Например, 14" min="1" max="31" required>
+          </div>
+          <div class="calc-field">
+            <label for="dob-month">Месяц</label>
+            <input type="number" id="dob-month" name="dob_month" inputmode="numeric" aria-describedby="dob-error" class="calc-input" placeholder="Например, 8" min="1" max="12" required>
+          </div>
+          <div class="calc-field">
+            <label for="dob-year">Год рождения</label>
+            <input type="number" id="dob-year" name="dob_year" inputmode="numeric" aria-describedby="dob-error" class="calc-input" placeholder="Например, 1989" min="1920" max="2026" required>
+          </div>
+          <div class="calc-submit-wrap">
+            <button type="submit" class="btn-tg" id="dob-calc-btn">
+              <span>Рассчитать код Души</span>
+            </button>
+          </div>
+        </form>
+
+        <div id="dob-error" class="calc-error" role="alert" aria-live="polite">
+          Пожалуйста, укажите корректную дату рождения: день (1–31), месяц (1–12) и четырёхзначный год (например, 1989).
+        </div>
+
+        <div class="calc-result-box" id="dob-result" aria-live="polite">
+          <div class="arcana-seal-row">
+            <div class="arcana-roman-seal" id="dob-roman">I</div>
+            <div class="arcana-meta">
+              <span class="arcana-meta-label" id="dob-symbol">✦ Сакральный Аркан Воплощения</span>
+              <span class="arcana-meta-sub" id="dob-badge">Ваш результат</span>
+            </div>
+          </div>
+          <h3 class="calc-result-title" id="dob-title">Архетип Души</h3>
+          <p class="calc-result-desc" id="dob-desc"></p>
+          <p class="calc-result-offer">На бесплатной 15–20-минутной диагностике в Telegram разберём, как ваш Аркан проявляется сейчас в деньгах, отношениях или деле жизни и с какого вопроса начать.</p>
+          <div class="calc-result-actions">
+            <a href="https://t.me/sprosiuakashi" target="_blank" rel="noopener noreferrer" class="btn-tg" id="dob-cta">
+              <span>Разобрать мой Аркан бесплатно (15–20 мин) →</span>
+            </a>
+            <a href="#diagnostic-quiz" class="btn-ghost">
+              <span>Сформировать запрос в тесте из 3 шагов ↓</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE DIAGNOSTIC QUIZ (3 STEPS, SVG ICONS) -->
+      <section class="quiz-card" id="diagnostic-quiz">
+        <div class="quiz-badge">✦ Экспресс-диагностика Души · 3 шага</div>
+        <div class="quiz-progress">
+          <span id="quiz-progress-label">Шаг 1 из 3 · Фокус сферы</span>
+          <div class="quiz-bar"><div class="quiz-bar-fill" id="quiz-bar-fill"></div></div>
+        </div>
+
+        <!-- Step 1 -->
+        <div class="quiz-step active" id="quiz-step-1">
+          <h2 class="quiz-step-title">Шаг 1: Какая сфера жизни требует ясности прямо сейчас?</h2>
+          <p class="quiz-step-sub">Выберите ключевое направление, которое вы хотите исследовать в Хрониках Акаши:</p>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="selectQuiz(1, 'money', 'Финансы и реализация')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </span>
+              <span><strong>Финансы и доход</strong>Пробить финансовый потолок, убрать денежные блоки и выгорание</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(1, 'love', 'Отношения и любовь')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </span>
+              <span><strong>Отношения и семья</strong>Повторяющиеся сценарии, одиночество, кармические связи с партнёром</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(1, 'purpose', 'Предназначение Души')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+              </span>
+              <span><strong>Предназначение</strong>Поиск своего пути, врождённых талантов и дела жизни</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(1, 'ancestry', 'Родовые программы и энергия')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              <span><strong>Род и энергия</strong>Снятие тяжёлых сценариев предков, возврат жизненной силы</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="quiz-step" id="quiz-step-2">
+          <h2 class="quiz-step-title">Шаг 2: Какой симптом проявляется сильнее всего?</h2>
+          <p class="quiz-step-sub">Что именно мешает вам двигаться дальше?</p>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="selectQuiz(2, 'cycle', 'События повторяются по кругу (день сурка)')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+              </span>
+              <span><strong>Замкнутый круг («День сурка»)</strong>Люди и обстоятельства меняются, но сценарий повторяется</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(2, 'wall', 'Упираюсь в невидимый стеклянный потолок')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              </span>
+              <span><strong>Невидимый барьер</strong>Прикладываю максимум усилий, но упираюсь в стеклянный потолок</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(2, 'burden', 'Чувствую чужой груз, потерю ориентиров и выгорание')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+              </span>
+              <span><strong>Чужой груз и выгорание</strong>Ощущение, что тащу ответственность за всех и теряю свои ориентиры</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(2, 'fear', 'Страх проявиться и сделать решительный шаг')">
+              <span class="quiz-opt-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <span><strong>Внутренний стоп-кран</strong>Умом всё понимаю, но перед важным шагом сковывает тревога</span>
+            </button>
+          </div>
+          <button type="button" class="quiz-reset" onclick="goBackQuiz(1)">← Вернуться к выбору сферы</button>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="quiz-step" id="quiz-step-3">
+          <h2 class="quiz-step-title">Шаг 3: Как давно вы замечаете этот сценарий?</h2>
+          <p class="quiz-step-sub">Финальный штрих для подготовки точных вопросов к Полю:</p>
+          <div class="quiz-options">
+            <button type="button" class="quiz-opt" onclick="selectQuiz(3, 'До 1 года (острый кризис или развилка выбора)', '')">
+              <span><strong>Недавно — до 1 года</strong>Острый кризис, важный выбор или смена жизненного этапа</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(3, 'От 2 до 5 лет (затяжной потолок)', '')">
+              <span><strong>От 2 до 5 лет</strong>Устойчивый сценарий, который не берут классические методы</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(3, 'Почти всю сознательную жизнь (глубинный узел)', '')">
+              <span><strong>Почти всю сознательную жизнь</strong>Глубинный кармический или семейно-родовой сценарий</span>
+            </button>
+            <button type="button" class="quiz-opt" onclick="selectQuiz(3, 'Хочу ясности на старте нового этапа', '')">
+              <span><strong>Действую на опережение</strong>Хочу сверить курс с планом Души и раскрыть потенциал</span>
+            </button>
+          </div>
+          <button type="button" class="quiz-reset" onclick="goBackQuiz(2)">← Назад к предыдущему шагу</button>
+        </div>
+
+        <!-- Step 4: Result -->
+        <div class="quiz-step" id="quiz-step-result" aria-live="polite">
+          <div class="quiz-result">
+            <div class="quiz-res-badge">✦ Персональный профиль запроса готов</div>
+            <h3 class="quiz-res-head" id="res-title">Ваш персональный запрос сформирован</h3>
+            <p id="res-desc">На основе ваших ответов основной корень задачи находится на уровне тонких кармических или родовых программ. Такие блоки невозможно рассчитать сухими формулами, но их можно точно диагностировать и мягко трансформировать в сессии чтения Хроник Акаши.</p>
+            <div class="quiz-res-focus">
+              <div class="quiz-res-focus-label">Сформированный фокус и рекомендуемые вопросы к Полю:</div>
+              <div id="res-summary" class="quiz-res-focus-val">—</div>
+            </div>
+            <div class="calc-result-actions">
+              <a href="https://t.me/sprosiuakashi" id="res-btn-tg" target="_blank" rel="noopener noreferrer" class="btn-tg">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.664 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                <span>Обсудить на бесплатной диагностике в Telegram →</span>
+              </a>
+              <button type="button" class="btn-ghost" id="online-quiz-copy-btn" onclick="copyOnlineQuizQuestions()">Скопировать список вопросов</button>
+              <button type="button" class="btn-ghost" onclick="resetQuiz()">← Пройти экспресс-тест заново</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    
+
+      <p>Многие путают работу с Хрониками с матрицей судьбы или астрологией. В этих системах действительно есть четкие формулы: вы вводите дату, время и место рождения, и программа выдает готовый текст. В Хрониках так не бывает. Здесь информация всегда считывается индивидуально через проводника — человека, который настраивается на ваши вибрации.</p>
+
+      <details class="arcana-directory">
+        <summary>Справочник всех 22 кодов Души по дате рождения (расшифровка Арканов I–XXII)</summary>
+        <div class="arcana-directory-body">
+          <p class="arcana-directory-note">Чтобы рассчитать ваш персональный код Души по дате рождения вручную, сложите все цифры даты (день, месяц, год) до числа от 1 до 22. Ниже приведена краткая расшифровка каждого из 22 стартовых Арканов.</p>
+          <div class="table-wrap" tabindex="0" role="region" aria-label="Справочник 22 кодов Души по дате рождения">
+            <table class="comparison-table">
+              <thead>
+                <tr>
+                  <th>Код</th>
+                  <th>Архетип Души</th>
+                  <th>Ключевой дар</th>
+                  <th>Главный урок воплощения</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong>I (1)</strong></td><td>Первопроходец и Созидатель</td><td>Сила намерения, запуск нового, материализация идей</td><td>Преодолеть сомнения и действовать из авторской позиции</td></tr>
+                <tr><td><strong>II (2)</strong></td><td>Интуиция и Единство</td><td>Глубокая эмпатия, чувствование скрытых смыслов</td><td>Доверять внутреннему голосу и не растворяться в других</td></tr>
+                <tr><td><strong>III (3)</strong></td><td>Изобилие и Материя</td><td>Земное процветание, созидание и плодородие</td><td>Принимать деньги и радость жизни без чувства вины</td></tr>
+                <tr><td><strong>IV (4)</strong></td><td>Мастер и Опора</td><td>Структурное мышление, лидерство и порядок</td><td>Отказаться от гиперконтроля и не тащить всё в одиночку</td></tr>
+                <tr><td><strong>V (5)</strong></td><td>Хранитель Знаний и Учитель</td><td>Передача глубоких знаний, этика и наставничество</td><td>Преодолеть синдром самозванца и вдохновлять примером</td></tr>
+                <tr><td><strong>VI (6)</strong></td><td>Гармония и Выбор Сердца</td><td>Любовь, эстетика и глубокий союз душ</td><td>Выбирать сердцем без зависимости от чужого одобрения</td></tr>
+                <tr><td><strong>VII (7)</strong></td><td>Движение и Победа</td><td>Целеустремлённость и лидерство к большим целям</td><td>Двигаться к результатам в потоке, без борьбы и выгорания</td></tr>
+                <tr><td><strong>VIII (8)</strong></td><td>Кармическое Равновесие</td><td>Понимание причинно-следственных законов и денег</td><td>Отпустить обиды и деление мира на чёрное и белое</td></tr>
+                <tr><td><strong>IX (9)</strong></td><td>Мудрец и Истина</td><td>Внутренняя зрелость, экспертиза и глубина</td><td>Не изолироваться от мира и щедро делиться ценностью</td></tr>
+                <tr><td><strong>X (10)</strong></td><td>Поток и Колесо Судьбы</td><td>Удачливость, чувство времени и доверие Вселенной</td><td>Отпустить тревожную суету и слышать подсказки Поля</td></tr>
+                <tr><td><strong>XI (11)</strong></td><td>Сила и Потенциал</td><td>Мощный энергетический ресурс и выносливость</td><td>Направлять силу на созидание без подавления себя и других</td></tr>
+                <tr><td><strong>XII (12)</strong></td><td>Новое Видение и Служение</td><td>Нестандартный взгляд, милосердие и чуткость</td><td>Выйти из сценария спасательства и позиции жертвы</td></tr>
+                <tr><td><strong>XIII (13)</strong></td><td>Трансформация и Обновление</td><td>Смелость завершать отжившее и начинать циклы</td><td>Не держаться за старые формы из страха перемен</td></tr>
+                <tr><td><strong>XIV (14)</strong></td><td>Душевный Баланс и Исцеление</td><td>Контакт с чувствами, целительство словом</td><td>Избегать эмоциональных качелей и беречь центр</td></tr>
+                <tr><td><strong>XV (15)</strong></td><td>Проявленность и Магнетизм</td><td>Харизма, видение сути людей, притяжение ресурсов</td><td>Освободиться от созависимости и страха своей силы</td></tr>
+                <tr><td><strong>XVI (16)</strong></td><td>Духовное Пробуждение</td><td>Ясность, выход из иллюзий, честный фундамент</td><td>Видеть в кризисах точку кратного внутреннего роста</td></tr>
+                <tr><td><strong>XVII (17)</strong></td><td>Звезда и Вдохновение</td><td>Яркий творческий канал и способность вдохновлять</td><td>Не прятать таланты и позволить себе быть видимым</td></tr>
+                <tr><td><strong>XVIII (18)</strong></td><td>Глубинное Подсознание</td><td>Связь с тонким планом и материализация мыслей</td><td>Очистить подсознание от фоновых страхов и сомнений</td></tr>
+                <tr><td><strong>XIX (19)</strong></td><td>Солнце, Щедрость и Масштаб</td><td>Лидерское тепло и создание масштабных проектов</td><td>Светить без выгорания и чувства вины за успех</td></tr>
+                <tr><td><strong>XX (20)</strong></td><td>Родовая Сила и Пробуждение</td><td>Яснознание и поддержка родовой системы</td><td>Освободиться от переплетений и жить своей судьбой</td></tr>
+                <tr><td><strong>XXI (21)</strong></td><td>Миротворец и Расширение Границ</td><td>Глобальное восприятие, свобода от шаблонов</td><td>Убрать внутренние ограничения и выйти в масштаб</td></tr>
+                <tr><td><strong>XXII (22)</strong></td><td>Высшая Свобода и Доверие</td><td>Лёгкость старта с нуля и внутренняя радость</td><td>Соединить свободу Души со взрослой ответственностью</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>

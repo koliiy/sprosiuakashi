@@ -1,0 +1,141 @@
+---
+layout: layouts/base.njk
+---
+{%- from "partials/icons.njk" import tgIcon, copyIcon -%}
+{%- set curUrl = canonicalPath or page.url -%}
+{%- set fullUrl = site.siteUrl + curUrl -%}
+{%- set pageDataObj = {
+  isPolicy: isPolicy,
+  schemaPreset: schemaPreset,
+  seoTitle: seoTitle,
+  seoDescription: seoDescription,
+  breadcrumbTitle: breadcrumbTitle,
+  datePublished: datePublished,
+  dateModified: dateModified,
+  faq: faq,
+  prayers: prayers,
+  reviewScreenshots: reviewScreenshots,
+  callouts: callouts
+} -%}
+
+  <main id="main-content">
+    <article class="page-wrap">
+      <nav class="breadcrumbs" aria-label="Хлебные крошки">
+        <a href="/">Главная</a>
+        {%- if not isPolicy %}
+        <span class="sep">›</span>
+        <a href="/#articles">База знаний</a>
+        {%- endif %}
+        <span class="sep">›</span>
+        <span class="current" aria-current="page">{{ breadcrumbTitle }}</span>
+      </nav>
+      <div class="eyebrow">{{ eyebrow }}</div>
+      <h1>{{ h1 | inlineMd | safe }}</h1>
+
+      {%- if not isPolicy %}
+      <div class="article-meta-bar" aria-label="Сведения о статье">
+        <span class="article-meta-item">✦ Автор: <strong>{{ site.authorName }}</strong>, проводник в Хрониках Акаши</span>
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+        <span class="article-meta-item">Обновлено: <time datetime="{{ dateModified or '2026-12-09' }}">{{ dateLabel or 'декабрь 2026' }}</time></span>
+        {%- if readingTime %}
+        <span class="article-meta-sep" aria-hidden="true">·</span>
+        <span class="article-meta-item">⏱ Время чтения: {{ readingTime }}</span>
+        {%- endif %}
+      </div>
+
+      {%- if geoSummary %}
+      <p class="geo-summary"><strong>Краткий ответ:</strong> {{ geoSummary | inlineMd | safe }}</p>
+      {%- endif %}
+
+      {%- if intro %}
+      <p class="intro">{{ intro | inlineMd | safe }}</p>
+      {%- endif %}
+      {%- endif %}
+
+      {%- if skipEnhance %}
+      {{ content | safe }}
+      {%- else %}
+      {{ content | enhanceArticleHtml(pageDataObj) | safe }}
+      {%- endif %}
+
+      {%- if not isPolicy %}
+        {%- if faq and faq.length %}
+      <section class="faq-block" aria-labelledby="faq-sec-title">
+        <h2 id="faq-sec-title">{{ faqHeading or 'Частые вопросы по теме' }}</h2>
+        <div class="faq-accordion">
+          {%- for item in faq %}
+          <div class="faq-item{{ ' open' if loop.first else '' }}">
+            <button class="faq-btn" type="button" aria-expanded="{{ 'true' if loop.first else 'false' }}">
+              <span>{{ item.question }}</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-content">
+              {{ item.answer | inlineMd | safe }}
+            </div>
+          </div>
+          {%- endfor %}
+        </div>
+      </section>
+        {%- endif %}
+
+      <div class="article-share-bar" aria-label="Поделиться статьёй">
+        <span class="article-share-label">Было полезно? Сохраните статью в Избранное или перешлите близким:</span>
+        <div class="article-share-actions">
+          <a href="https://t.me/share/url?url={{ fullUrl | urlEncode }}&text={{ (shareText or seoTitle) | urlEncode }}" target="_blank" rel="noopener noreferrer" class="btn-share-tg">
+            {{ tgIcon(20, 20) }}
+            <span>Переслать в Telegram</span>
+          </a>
+          <button type="button" class="btn-share-copy" data-copy-url="{{ fullUrl }}">
+            {{ copyIcon() }}
+            <span>Скопировать ссылку</span>
+          </button>
+        </div>
+      </div>
+
+      <aside class="author-bio"><strong>Об авторе:</strong> {{ site.authorBioText }} <a href="{{ tgPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer">{{ authorBioLinkText or 'Записаться на бесплатную диагностику →' }}</a></aside>
+
+        {%- if bottomCallout %}
+      <div class="inline-callout">
+        <div class="inline-callout-label">{{ bottomCallout.label }}</div>
+        <div class="inline-callout-title">{{ bottomCallout.title }}</div>
+        <p class="mb-0">{{ bottomCallout.text | inlineMd | safe }}</p>
+      </div>
+        {%- endif %}
+
+      <div class="sacred-divider" aria-hidden="true">☽ ✦ ☾</div>
+      <div class="cta-block">
+        <h2>{{ ctaHeading or 'Готовы разобрать ваш запрос в Хрониках Акаши?' }}</h2>
+        <p>{{ (ctaText or 'Запишитесь на бесплатную 15–20-минутную диагностику в Telegram.') | inlineMd | safe }}</p>
+        <a href="{{ tgPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-tg">
+          {{ tgIcon(20, 20) }}
+          <span>{{ ctaButtonText or ('Написать в Telegram @' + site.telegramHandle) }}</span>
+        </a>
+        <div class="contact-backup-row">
+          <button type="button" class="btn-copy-tg" data-copy-tg="@{{ site.telegramHandle }}">
+            {{ copyIcon() }}
+            <span>Скопировать ник @{{ site.telegramHandle }} (если не открывается Telegram)</span>
+          </button>
+        </div>
+      </div>
+
+        {%- if related and related.length %}
+      <div class="related">
+        <h2>{{ relatedHeading or 'Читайте также:' }}</h2>
+        <div class="related-links">
+          {%- for rel in related %}
+          <a href="{{ rel.url }}">{{ rel.title }}</a>
+          {%- endfor %}
+        </div>
+      </div>
+        {%- endif %}
+      {%- endif %}
+    </article>
+  </main>
+
+  {%- if not isPolicy %}
+  <!-- Floating Mobile Sticky CTA -->
+  <a href="{{ tgPrefill | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="mobile-sticky-cta" aria-label="Написать проводнику в Telegram">
+    {{ tgIcon(20, 20) }}
+    <span>{{ site.mobileStickyArticleCtaText }}</span>
+  </a>
+  {%- endif %}

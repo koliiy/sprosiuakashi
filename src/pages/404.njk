@@ -1,0 +1,28 @@
+{%- from "partials/icons.njk" import cardIcon -%}
+  <main class="page-404" id="main-content">
+    <span class="badge">{{ badge }}</span>
+    <div class="code-404">{{ code }}</div>
+    <h1>{{ title }}</h1>
+    <p class="lead">{{ lead }}</p>
+    <div class="actions-grid">
+      {%- for link in links %}
+      <a href="{{ link.url }}"{% if link.url.startsWith('http') %} target="_blank" rel="noopener noreferrer"{% endif %} class="act-card">
+        <div>
+          <span class="act-icon-svg" aria-hidden="true">
+            {{ cardIcon(link.icon) }}
+          </span>
+          <div class="act-title">{{ link.title }}</div>
+          <div class="act-desc">{{ link.description }}</div>
+        </div>
+        <span class="act-arrow">{{ link.cta }}</span>
+      </a>
+      {%- endfor %}
+    </div>
+
+    <h2 class="popular-title">{{ popularTitle }}</h2>
+    <div class="popular-links">
+      {%- for pl in popularLinks %}
+      <a href="{{ pl.url }}">{{ pl.label }}</a>
+      {%- endfor %}
+    </div>
+  </main>

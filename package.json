@@ -1,0 +1,15 @@
+{
+  "name": "sprosiuakashi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Спроси у Акаши — статичний сайт на Eleventy + Pages CMS",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "js-yaml": "^4.1.0",
+    "markdown-it": "^14.1.0"
+  }
+}

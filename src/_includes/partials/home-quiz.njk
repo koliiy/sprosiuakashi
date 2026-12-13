@@ -1,0 +1,130 @@
+    <section class="quiz-section" id="home-diagnostic-quiz">
+      <div class="container">
+        <div class="calc-card quiz-standalone-card reveal">
+          <div class="calc-header-grid">
+            <div>
+              <div class="badge">{{ home.quizSection.badge }}</div>
+              <h2 class="stitle">{{ home.quizSection.title | inlineMd | safe }}</h2>
+            </div>
+            <p>{{ home.quizSection.description }}</p>
+          </div>
+
+          <div class="calc-quiz-divider quiz-standalone-body">
+            <div class="quiz-progress">
+              <span id="home-quiz-step-label">Экспресс-диагностика запроса · Шаг 1 из 3</span>
+              <div class="quiz-bar"><div class="quiz-bar-fill" id="home-quiz-bar-fill"></div></div>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="quiz-step active" id="home-q-step-1">
+              <h3 class="quiz-step-title">1. Какая сфера жизни сейчас больше всего требует ясности?</h3>
+              <p class="quiz-step-sub">Выберите направление, чтобы сфокусировать диагностику и подобрать вопросы к Полю:</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-opt" data-home-step="1" data-home-val="money">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                  </span>
+                  <span><strong>Деньги и реализация</strong>Невидимый финансовый потолок, долги, страх поднять чек или выгорание</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="1" data-home-val="love">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                  </span>
+                  <span><strong>Отношения и семья</strong>Повторяющиеся типажи партнёров, одиночество, кризис или кармическая связь</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="1" data-home-val="purpose">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>
+                  </span>
+                  <span><strong>Предназначение и путь Души</strong>Ощущение «живу не свою жизнь», поиск своих истинных даров и масштаба</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="1" data-home-val="ancestry">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  </span>
+                  <span><strong>Родовые сценарии и энергия</strong>Тяжёлые семейные программы, хронический упадок сил и фоновая тревога</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="quiz-step" id="home-q-step-2">
+              <h3 class="quiz-step-title">2. Что вы чувствуете ярче всего в этой ситуации?</h3>
+              <p class="quiz-step-sub">Этот маркер показывает, на каком слое — личном, родовом или кармическом — удерживается блок:</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-opt" data-home-step="2" data-home-val="День сурка: декорации и люди меняются, а итог всегда один и тот же">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                  </span>
+                  <span><strong>Эффект «Дня сурка»</strong>Люди, работы и обстоятельства меняются, но сценарий завершается одинаково</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Невидимая стена: делаю максимум усилий, но упираюсь в потолок">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+                  </span>
+                  <span><strong>Невидимая стеклянная стена</strong>Делаю всё правильно и много работаю, но результат упирается в потолок</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Чужой груз: ощущение, что проживаю не свою судьбу или несу ответственность за всех">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                  </span>
+                  <span><strong>Чужой груз на плечах</strong>Будто проживаю судьбу родителей или тащу ответственность за всю семью</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="2" data-home-val="Страх шага: умом понимаю, что пора менять жизнь, но внутри сковывает тревога">
+                  <span class="quiz-opt-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                  </span>
+                  <span><strong>Внутренний стоп-кран</strong>Умом понимаю, что пора делать шаг, но тело сковывает необъяснимый страх</span>
+                </button>
+              </div>
+              <button type="button" class="quiz-reset" data-home-back="0">← Вернуться к выбору сферы</button>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="quiz-step" id="home-q-step-3">
+              <h3 class="quiz-step-title">3. Как давно длится этот сценарий?</h3>
+              <p class="quiz-step-sub">Последний шаг для формирования вашей персональной карты вопросов к Хроникам Акаши:</p>
+              <div class="quiz-options">
+                <button type="button" class="quiz-opt" data-home-step="3" data-home-val="Около года (острый кризис или важная развилка выбора)">
+                  <span><strong>Недавно — до 1 года</strong>Острый кризис, потеря ориентиров или сложная развилка выбора прямо сейчас</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="3" data-home-val="От 2 до 5 лет (затяжной потолок, который не берут обычные методы)">
+                  <span><strong>От 2 до 5 лет</strong>Затяжной потолок, который не поддаётся логическому анализу и психологии</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="3" data-home-val="Почти всю сознательную жизнь (глубинный кармический или родовой узел)">
+                  <span><strong>Почти всю сознательную жизнь</strong>Ощущение глубинного сценария, который передаётся из поколения в поколение</span>
+                </button>
+                <button type="button" class="quiz-opt" data-home-step="3" data-home-val="Хочу действовать на опережение и узнать свой истинный потенциал">
+                  <span><strong>Хочу ясности на старте нового этапа</strong>Сверить курс с планом Души перед важным проектом, переездом или решением</span>
+                </button>
+              </div>
+              <button type="button" class="quiz-reset" data-home-back="1">← Назад к предыдущему шагу</button>
+            </div>
+
+            <!-- Quiz Result -->
+            <div class="quiz-step" id="home-q-result" aria-live="polite">
+              <div class="quiz-result">
+                <div class="quiz-res-badge" id="home-res-badge">✦ Диагностический профиль готов</div>
+                <h3 id="home-res-title" class="quiz-res-head">Вероятный источник: кармический и родовой уровень</h3>
+                <p id="home-res-desc"></p>
+                <div class="quiz-res-focus">
+                  <strong class="quiz-res-focus-label">Рекомендуемый фокус вопросов к Хроникам Акаши:</strong>
+                  <div id="home-res-questions" class="quiz-res-focus-val"></div>
+                </div>
+                <div class="calc-result-actions">
+                  <a href="{{ '' | tgUrl(site.telegramHandle) }}" target="_blank" rel="noopener noreferrer" class="btn-tg" id="home-res-tg-btn">
+                    <span>Записаться на бесплатную диагностику с этим разбором</span>
+                  </a>
+                  <button type="button" class="btn-ghost" id="home-quiz-copy-btn">
+                    <span>Скопировать список вопросов</span>
+                  </button>
+                  <button type="button" class="btn-ghost" id="home-quiz-reset-btn">
+                    <span>Пройти тест заново ↺</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
